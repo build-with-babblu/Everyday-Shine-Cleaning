@@ -52,8 +52,8 @@ function Header() {
             </div>
             <div className="top-contact">
               <span>
-                <Link target="_blank" href="mailto:bigdayvisuals26@gmail.com">
-                  <FaEnvelope /> bigdayvisuals26@gmail.com
+                <Link href="mailto:everydayshinegroupltd@gmail.com">
+                  <FaEnvelope /> everydayshinegroupltd@gmail.com
                 </Link>
               </span>
               <span>
@@ -113,7 +113,7 @@ function Header() {
                 </div>
                 <div>
                   <small>Need Help?</small>
-                  <h6>+91 6280035719</h6>
+                  <Link href="tel:+44 7990269225">+44 7990269225</Link>
                 </div>
               </div>
             </Offcanvas.Body>
