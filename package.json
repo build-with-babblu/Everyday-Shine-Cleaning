@@ -1,0 +1,28 @@
+{
+  "name": "gardencleaning",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@iconify-react/uix": "gitlab:iconify-icons/react#uix",
+    "bootstrap": "^5.3.9",
+    "framer-motion": "^14.14.0",
+    "glightbox": "^3.3.1",
+    "gsap": "^3.15.1",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-bootstrap": "^2.10.10",
+    "react-countup": "^6.5.3",
+    "react-dom": "19.3.0",
+    "react-icons": "^5.7.0"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6"
+  }
+}
