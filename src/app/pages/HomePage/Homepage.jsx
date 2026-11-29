@@ -167,13 +167,13 @@ function Homepage() {
             <p>At Garlex, we provide professional garden cleaning and maintenance services to keep your outdoor spaces neat, healthy and beautiful. From removing dry leaves and unwanted weeds to lawn cleaning and seasonal garden care, we make every corner of your garden look its best.</p>
             <div className="AbtCard">
               <ul>
-                <li><FaCheck size={14} /> Garden Cleaning & Waste Removal</li>
-                <li><FaCheck size={14} /> Weed Removal & Garden Clearing</li>
-                <li><FaCheck size={14} /> Lawn Cleaning & Maintenance</li>
-                <li><FaCheck size={14} /> Hedge Trimming & Pruning</li>
+                <li><FaCheck size={12} /> Garden Cleaning & Waste Removal</li>
+                <li><FaCheck size={12} /> Weed Removal & Garden Clearing</li>
+                <li><FaCheck size={12} /> Lawn Cleaning & Maintenance</li>
+                <li><FaCheck size={12} /> Hedge Trimming & Pruning</li>
               </ul>
               <div className="Abtbtm">
-                <MainBTN Text="Explore Services" herfs="#" />
+                <MainBTN Text="Explore Services" herfs="#" variant="dark" />
                 <div className="Ctd">
                   <div className="icon"><MdOutlineLocalPhone size={24} /></div>
                   <div className="CtaLink">
@@ -292,8 +292,8 @@ function Homepage() {
             <h2>Fast, Reliable Garden Cleaning & Yard Restoration</h2>
             <p>From overgrown yards and fallen leaves to stubborn weeds and green waste, our team handles the heavy lifting. We clear, trim, and refresh your outdoor space quickly, safely, and eco-friendly—leaving your garden spotless and ready to enjoy.</p>
             <div className="HeroBTNDiv">
-              <MainBTN Text="Book a Cleanup" herfs="#" />
-              <MainBTN Text="Get a Free Quote" herfs="#" />
+              <MainBTN Text="Book a Cleanup" herfs="#" variant="dark" />
+              <MainBTN Text="Get a Free Quote" herfs="#" variant="dark" />
             </div>
           </div>
           <div className="HeroRight">
@@ -728,8 +728,8 @@ export function SpanHead({Text , Extraclass}) {
     {Text}</h6>
   </div>;
 }
-export function MainBTN({Text,herfs}) {
-  return <div className="HeroBtn">
+export function MainBTN({ Text, herfs, variant = "default" }) {
+  return <div className={`HeroBtn ${variant === "dark" ? "DarkBtn" : ""}`}>
     <Link href={herfs}>{Text}</Link>
   </div>;
 }
