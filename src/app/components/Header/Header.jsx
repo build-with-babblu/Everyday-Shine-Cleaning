@@ -74,7 +74,7 @@ function Header() {
         <Container fluid className="container-xl">
 
           <Navbar.Brand as={Link} href="/" className="NavLogoDiv">
-            <Image src="/Images/greenlogo.png" alt="BigDayVisuals" width={150} height={120} />
+            <Image src="/Images/MainLogo.png" alt="MainLogo" width={150} height={120} />
           </Navbar.Brand>
           
 
@@ -96,14 +96,15 @@ function Header() {
               <Nav className="mx-auto nav-menu">
                 <Nav.Link href="/">Home</Nav.Link>
                 <Nav.Link href="/#About">About</Nav.Link>
-                <NavDropdown title="Services" id="services-dropdown" className="services-dropdown">
+                <Nav.Link href="/#About">Services</Nav.Link>
+                {/* <NavDropdown title="Services" id="services-dropdown" className="services-dropdown">
                   <NavDropdown.Item href="/#Services">Vertical Farming Solutions</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Seasonal Gardening</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Smart Gardening</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Commercial Gardening</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Large-Scale Gardening</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Garden Installation</NavDropdown.Item>
-                </NavDropdown>
+                </NavDropdown> */}
                 <Nav.Link href="/#Team">Teams</Nav.Link>
                 <Nav.Link target="_blank" href="/contact-us">Contact</Nav.Link>
               </Nav>
@@ -111,7 +112,7 @@ function Header() {
                 <div className="phone-icon">
                   <FaPhoneAlt />
                 </div>
-                <div>
+                <div className="bt">
                   <small>Need Help?</small>
                   <Link href="tel:+44 7990269225">+44 7990269225</Link>
                 </div>

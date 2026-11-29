@@ -2,13 +2,13 @@
 /* Top Bar */
 
 .topbar{
-    background: var(--FtBGG);
-    color:var(--background1);
+    background: var(--headerbg);
+    color:var(--dark-blue-color);
     height:45px;
     overflow:hidden;
     letter-spacing:1.6px;
     font-weight:600;
-    border-bottom:1px solid #e6e6e688;
+    border-bottom:1px solid var(--dark-blue-color);
     opacity: 1;
     font-family: var(--secondaryfonts) !important;
 }
@@ -29,16 +29,17 @@
 }
 
 .social-icons a{
-    color:var(--background1);
-    transition:.3s;
+    color:var(--dark-blue-color);
+    transition: color 0.3s ease-in-out;
     font-size:16px;
     font-weight:600;
+    &:hover{
+        color:var(--blue-color);
+        transform: scale(1.1); 
+
+    }
 }
 
-.social-icons a:hover{
-    color:var(--gold-soft);
-    transform: scale(1.1); 
-}
 
 .marquee{
     flex:1;
@@ -53,7 +54,7 @@
 
 .marquee-content span{
     margin-right:70px;
-    color:var(--background1);
+    color:var(--dark-blue-color);
     font-size:14px;
 
 }
@@ -61,11 +62,11 @@
 @keyframes marquee{
 
 0%{
-transform:translateX(0);
+    transform:translateX(0);
 }
 
 100%{
-transform:translateX(-50%);
+    transform:translateX(-50%);
 }
 
 }
@@ -82,11 +83,12 @@ transform:translateX(-50%);
     display:flex;
     align-items:center;
     gap:8px;
-    color:var(--background1);
+    color:var(--dark-blue-color);
     font-size:12px;
+    font-family: var(--primaryfonts);
 }
 .top-contact span a{
-    color:var(--background1);
+    color:var(--dark-blue-color);
     font-size:12px;
 }
 
@@ -95,9 +97,26 @@ transform:translateX(-50%);
 /* Header */
 
 .main-header{
-    background: var(--FtBGG);
-    padding:18px 0;
+    background: var(--headerbg);
+    padding:8px 0;
     box-shadow: var(--shadow-gold);
+    position: relative;
+    &::before{
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 30px;
+        bottom: -30px;
+        left: 0;
+        -webkit-mask-image: url(/Images/mask.svg);
+        -webkit-mask-size: cover;
+        -webkit-mask-position: bottom center;
+        transform: rotate(0deg);
+        z-index: 1;
+        --e-transform-flipY: -1;
+        background-color: #FFFFFF;
+        transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
+    }
 }
 
 .main-header .NavLogoDiv{
@@ -117,7 +136,7 @@ transform:translateX(-50%);
 
 .nav-menu > .nav-link,
 .nav-menu > .services-dropdown > .dropdown-toggle{
-    color:var(--background1) !important;
+    color:var(--dark-blue-color) !important;
     font-weight:500;
     position:relative;
     letter-spacing:1.6px;
@@ -131,7 +150,7 @@ transform:translateX(-50%);
     bottom:0;
     width:0;
     height:2px;
-    background:var(--background1);
+    background:var(--dark-blue-color);
     transition:.4s;
 }
 
@@ -146,7 +165,7 @@ transform:translateX(-50%);
     bottom:0;
     width:0;
     height:2px;
-    background:var(--background1);
+    background:var(--dark-blue-color);
     transition:.4s;
 }
 
@@ -194,29 +213,35 @@ transform:translateX(-50%);
     width:50px;
     height:50px;
     border-radius:50%;
-    background:var(--background1);
-    color:var(--foreground);
+    background:var(--dark-blue-color);
+    color:var(--background);
     display:flex;
     justify-content:center;
     align-items:center;
 }
 
+.phone-box .bt{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
 .phone-box small{
-    color:var(--background1);
+    color:var(--blue-color);
     letter-spacing:1.6px;
     text-transform:uppercase;
     font-size:14px;
+    font-weight: 500;
 }
 
-.phone-box h6{
+.phone-box a{
     margin:0;
     font-weight:600;
     letter-spacing:3.6px;
-    color:var(--background1);
+    color:var(--dark-blue-color);
     font-size:14px;
     transition: all 0.3s ease-in;
     &:hover{
-        color: var(--background1);
+        color: var(--blue-color);
     }
 }
 

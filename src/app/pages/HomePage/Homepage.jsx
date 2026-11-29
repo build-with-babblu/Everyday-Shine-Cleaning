@@ -13,6 +13,7 @@ import GoogleReviews from "@/app/components/GoogleReview/GoogleReviews";
 import { BiWorld } from "react-icons/bi";
 import { SlCalender } from "react-icons/sl";
 import { PiFlowerTulip, PiTreeEvergreenThin } from "react-icons/pi";
+import FAQ from "@/app/components/FAQ/FAQ";
 
 function Homepage() {
 
@@ -475,6 +476,8 @@ function Homepage() {
       </Container>
     </section>
 
+    <GoogleReviews/>
+
     <section className="CallAwaySec">
         <Container fluid className="container-xl">
           <div className="CallAwayData">
@@ -505,22 +508,13 @@ function Homepage() {
             <div className="AwayBtnDiv">
               <Link className="Whatsapp" href="#"><FaWhatsapp size={24} /> Chat on WhatsApp</Link>
               <Link className="Phone" href="#"><MdPhoneCallback /> Make a Call</Link>
+              <MainBTN Text="Make a Call" herfs="#" />
               
             </div>
 
           </div>
         </Container>
     </section>
-
-    
-    
-
-
-   
-
-    
-
-    <GoogleReviews/>
 
     <section className="ContactUsSec">
       <div className="ContactUsData">
@@ -662,35 +656,37 @@ function Homepage() {
       
     </section>
 
-      <section className="NextGenSection">
-        <Container fluid className="container-xl">
-          <div className="NextGenData">
-            <div>
-              <VideoButton />
-            </div>
-            <h2>Your Yard. Our Care. Spotless Results.</h2>
-            <p>From overgrown yards and fallen leaves to stubborn weeds and heavy green waste, we handle the mess. Our experienced crew restores, trims, and refreshes your outdoor space so you can enjoy a clean garden again. </p>
-            <MainBTN Text="Get a Free Quote" herfs="#" />
+    <section className="NextGenSection">
+      <Container fluid className="container-xl">
+        <div className="NextGenData">
+          <div>
+            <VideoButton />
           </div>
-        </Container>
-        <div className="GenrationCount" key={statsRefreshKey}>
-          {generationStats.map((item) => (
-            <div className="GenCountItem" key={item.id}>
-              <h4>
-                <CountUp
-                  key={`${item.id}-${statsRefreshKey}`}
-                  end={item.value}
-                  duration={2.5}
-                  enableScrollSpy={true}
-                  scrollSpyOnce={true}
-                />
-                {item.suffix}
-              </h4>
-              <p>{item.label}</p>
-            </div>
-          ))}
+          <h2>Your Yard. Our Care. Spotless Results.</h2>
+          <p>From overgrown yards and fallen leaves to stubborn weeds and heavy green waste, we handle the mess. Our experienced crew restores, trims, and refreshes your outdoor space so you can enjoy a clean garden again. </p>
+          <MainBTN Text="Get a Free Quote" herfs="#" />
         </div>
-      </section>
+      </Container>
+      <div className="GenrationCount" key={statsRefreshKey}>
+        {generationStats.map((item) => (
+          <div className="GenCountItem" key={item.id}>
+            <h4>
+              <CountUp
+                key={`${item.id}-${statsRefreshKey}`}
+                end={item.value}
+                duration={2.5}
+                enableScrollSpy={true}
+                scrollSpyOnce={true}
+              />
+              {item.suffix}
+            </h4>
+            <p>{item.label}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <FAQ/>
 
       
 

@@ -1,7 +1,11 @@
 .GoogleReviewSec{
   background: var(--background);
-  padding: 100px 0px;
+  /* padding: 100px 0px; */
+  min-height: 780px;
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   &::before{
         position: absolute;
         content: "";
@@ -13,7 +17,6 @@
         -webkit-mask-size: cover;
         -webkit-mask-position: bottom center;
         transform: rotate(180deg);
-        z-index: 1;
         --e-transform-flipY: -1;
         background-color: #f71515;
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
@@ -29,7 +32,6 @@
         -webkit-mask-size: cover;
         -webkit-mask-position: bottom center;
         transform: rotate(360deg);
-        z-index: 1;
         --e-transform-flipY: -1;
         background-color: #ebeae9;
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
@@ -38,16 +40,17 @@
 .GoogleReviewSec .ReviewData{
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-items: center;
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv{
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 65px;
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .ReviewHeading{
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .ReviewHeading small{
   display: flex;
@@ -56,138 +59,127 @@
   font-weight: 600;
   text-transform: uppercase;
   gap: 12px;
-  font-size: 16px;
-}
-
-
-
-
-
-
-
-
-.GoogleReviewSec .ReviewData .TopReview{
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-}
-.GoogleReviewSec .ReviewData .TopReview .ReviewHeading{
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.GoogleReviewSec .ReviewData .TopReview .ReviewHeading em{
-  background: var(--gradient-gold);
-  color: #0000;
-  -webkit-background-clip: text;
-  background-clip: text;
-  font-family: var(--primary-font);
-  font-size: 24px;
-  font-weight: 400;
-}
-.GoogleReviewSec .ReviewData .TopReview .ReviewHeading h2{
-  font-size: 58px;
-  text-transform: capitalize;
-  font-weight: 400;
-}
-.GoogleReviewSec .ReviewData .TopReview .ReviewHeading p{
   font-size: 14px;
-  font-family: var(--primary-font);
-  color: var(--muted-foreground);
-  font-weight: 500;
-  letter-spacing: 1.6;
 }
-.GoogleReviewSec .ReviewData .TopReview .ReviewStory p{
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  font-family: var(--primary-font);
-  color: var(--secondary-foreground);
-  font-size: 16px;
-  text-transform: uppercase;
-  letter-spacing: 3.6;
-}
-.GoogleReviewSec .ReviewData .TopReview .ReviewStory p span{
-  background: var(--gradient-gold);
-  color: #0000;
-  -webkit-background-clip: text;
-  background-clip: text;
-  font-family: var(--primary-font);
-  font-size: 22px;
+.GoogleReviewSec .ReviewData .LeftRevieDiv .ReviewHeading h2{
+  font-size: 56px;
+  line-height: 1.2;
   font-weight: 600;
 }
-.GoogleReviewSec .ReviewData .BottomReview{
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card{
+  border: none;
+}
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body{
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 8px;
 }
-/* .GoogleReviewSec .ReviewData .BottomReview .static-review-slider{
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-} */
-.GoogleReviewSec .ReviewData .BottomReview .static-review-slider .static-review-card {
-  background: var(--gradient-gold-hover);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  color: var(--primary-foreground);
-  min-height: 17rem;
-  box-shadow: var(--shadow-gold);
-}
-.GoogleReviewSec .ReviewData .BottomReview .static-review-slider .static-review-card .card-body {
-  padding: clamp(1.4rem, 3vw, 2.2rem);
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-.GoogleReviewSec .ReviewData .BottomReview .static-review-slider .static-review-card .card-body h6{
-  font-size: 14px;
-  color: var(--primary-foreground);
-  font-family: var(--primary-font);
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body h6{
+  font-size: 22px;
   font-weight: 500;
-  letter-spacing: 3.6px;
+  line-height: 1.2;
 }
-
-.GoogleReviewSec .ReviewData .BottomReview .static-review-slider .static-review-card .card-body .static-review-stars {
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .static-review-stars {
   display: inline-flex;
   gap: 0.13rem;
-  color: #f3eee3a4;
-  font-size: 1rem;
+  color: #00000060;
+  font-size: 1.2rem;
   letter-spacing: 0.08em;
 }
-.GoogleReviewSec .ReviewData .BottomReview .static-review-slider .static-review-card .card-body .static-review-stars .is-filled {
-  color: #120f0c;
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .static-review-stars .is-filled {
+  color: 	var(--green-color);
 }
-.GoogleReviewSec .static-review-card .card-body .static-review-copy {
-  color: #120f0c;
-  max-width: 70rem;
-  font-weight: 500;
-  font-size: 29px;
-  font-family: var(--primary-font);
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body p.paragraph{
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  text-transform: capitalize;
+  min-height: 90px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 20px;
+  margin-top: 18px !important;
 }
-.GoogleReviewSec .static-review-card .card-body .static-review-bottomline{
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData{
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 14px;
 }
-.GoogleReviewSec .static-review-card .card-body .static-review-bottomline .AuthorDiv{
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData .AuthImg{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData .AuthImg img{
+  border-radius: 50%;
+  object-fit: cover;
+}
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData .AuthorDiv{
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
-.GoogleReviewSec .static-review-card .card-body .static-review-bottomline .AuthorDiv h4{
-  color: #120f0c;
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData .AuthorDiv h4{
+  font-size: 20px;
   font-weight: 500;
-  font-size: 29px;
-  font-family: var(--primary-font);
+  color: var(--primary-color);
 }
-.GoogleReviewSec .static-review-card .card-body .static-review-bottomline  p{
-  color: #120f0c;
-  font-weight: 400;
-  font-size: 18px;
-  font-family: var(--primary-font);
+.GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData .AuthorDiv p{
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primary-color);
+  opacity: 0.7;
+  font-family: var(--primaryfonts);
 }
-.GoogleReviewSec .static-review-carousel .carousel-indicators [data-bs-target] {
+.GoogleReviewSec .ReviewData .RightRevieDiv{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  &::after{
+    content: "";
+    position: absolute;
+    top: -120px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    background: url(/Images/testimonial-img.png) no-repeat;
+    background-size: 100% 100%;
+    width: 710px;
+    height: 820px;
+    z-index: 2;
+  }
+}
+.GoogleReviewSec .ReviewData .RightRevieDiv .build {
+  position: relative;
+  border-radius: 50%;
+  &::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(50% 50% at 50% 50%, rgba(217, 239, 130, 0.171) 0%, var(--wdtAccentTxtColor) 100%);
+  }
+}
+.GoogleReviewSec .ReviewData .RightRevieDiv .build img{
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+
+
+
+/* .GoogleReviewSec .static-review-carousel .carousel-indicators [data-bs-target] {
   width: 0.45rem;
   height: 0.45rem;
   border: 0;
@@ -198,4 +190,4 @@
 }
 .GoogleReviewSec .carousel-control-prev , .GoogleReviewSec .carousel-control-next {
   display: none;
-}
+} */

@@ -5,39 +5,55 @@ import { Card, Carousel, Col, Container, Row } from 'react-bootstrap';
 import { gsap } from 'gsap';
 import './GoogleReviews.css';
 import { GiChestnutLeaf } from 'react-icons/gi';
+import Image from 'next/image';
 
 
 const REVIEWS = [
   {
     id: 'demo-1',
     author: 'Anil Kumar',
-    occasion: 'Wedding photography',
-    rating: 5,
+    occasion: 'A garden we love spending time in',
+    rating: 3,
     date: '23/02/2026',
-    text: 'The team made our special day feel relaxed and captured so many moments we will always treasure.',
+    text: 'Everyday Shine Cleaning did a wonderful job tidying our garden. The team was thorough, friendly, and left everything looking fresh and cared for.',
     sourceUrl: '',
+    img:'/Images/prop2.jpg',
     isDemo: true,
   },
   {
     id: 'demo-2',
-    author: 'xyz',
-    occasion: 'Pre-wedding shoot',
+    author: 'Anil Kumar',
+    occasion: 'The garden looks refreshed',
     rating: 3,
-    date: 'Sample review',
-    text: 'We felt comfortable throughout the shoot, and the photos told our story beautifully.',
+    date: '23/02/2026',
+    text: 'Our garden had become overgrown, but the team brought it back to life. They worked carefully, cleared everything away, and made the whole space feel welcoming again.',
     sourceUrl: '',
+    img:'/Images/prop2.jpg',
     isDemo: true,
   },
   {
     id: 'demo-3',
-    author: 'yzx',
-    occasion: 'Birthday celebration',
-    rating: 5,
-    date: 'Sample review',
-    text: 'They captured the smiles, little details, and happy chaos of the celebration perfectly.',
+    author: 'Anil Kumar',
+    occasion: 'Reliable and thoughtful service',
+    rating: 3,
+    date: '23/02/2026',
+    text: 'Booking was easy, the team arrived on time, and they took real care with our plants and outdoor space. We’re delighted with the result.',
     sourceUrl: '',
+    img:'/Images/prop2.jpg',
     isDemo: true,
   },
+  {
+    id: 'demo-4',
+    author: 'Anil Kumar',
+    occasion: 'More time to enjoy outdoors',
+    rating: 3,
+    date: '23/02/2026',
+    text: 'Everyday Shine Cleaning made our garden feel like somewhere we want to relax again. The work was neat, and the team was lovely to deal with.',
+    sourceUrl: '',
+    img:'/Images/prop2.jpg',
+    isDemo: true,
+  },
+  
 ];
 
 function Stars({ rating }) {
@@ -52,7 +68,6 @@ function Stars({ rating }) {
 
 export default function GoogleReviews({
   title = 'Growing Smiles',
-  subtitle = 'Every celebration has a story. Here are a few words from the people who shared theirs with us.',
   reviews = REVIEWS,
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -96,49 +111,55 @@ export default function GoogleReviews({
       <Container fluid className='container-xl'>
         <div className="ReviewData">
           <div className="LeftRevieDiv">
-
             <div className="ReviewHeading" ref={headingRef}>
-              <small><GiChestnutLeaf size={28} /> Real Stories</small>
+              <small><GiChestnutLeaf size={24} /> Real Stories</small>
               <h2>{title}</h2>
-              <p>{subtitle}</p>
             </div>
-
-           
-
-            <div className="BottomReview">
-              <div
-                className="static-review-slider"  onMouseEnter={() => setIsPaused(true)} onMouseLeave={() => setIsPaused(false)} onFocusCapture={() => setIsPaused(true)}
-                onBlurCapture={(event) => {
-                  if (!event.currentTarget.contains(event.relatedTarget)) setIsPaused(false);
-                }} role="region" aria-roledescription="carousel" aria-label="Client testimonials; pauses on hover or keyboard focus" >
-                <Carousel activeIndex={activeIndex} onSelect={(index) => setActiveIndex(index)}
-                  interval={null} controls={items.length > 1} indicators={items.length > 1} keyboard pause={false} touch wrap className="static-review-carousel">
-                  {items.map((review, index) => (
-                    <Carousel.Item key={review.id || index}>
-                        <Card className="static-review-card">
-                          <Card.Body>
+            <div
+              className="static-review-slider"  onMouseEnter={() => setIsPaused(true)} onMouseLeave={() => setIsPaused(false)} onFocusCapture={() => setIsPaused(true)}
+              onBlurCapture={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) setIsPaused(false);
+              }} role="region" aria-roledescription="carousel" aria-label="Client testimonials; pauses on hover or keyboard focus" >
+              <Carousel activeIndex={activeIndex} onSelect={(index) => setActiveIndex(index)}
+                interval={null} controls={items.length > 1} indicators={items.length > 1} keyboard pause={false} touch wrap className="static-review-carousel">
+                {items.map((review, index) => (
+                  <Carousel.Item key={review.id || index}>
+                      <Card className="static-review-card">
+                        <Card.Body>
                             <h6>{review.occasion}</h6>
                             <Stars rating={review.rating} />
-                            <Card.Text className="static-review-copy">“{review.text}”</Card.Text>
-                            <div className="static-review-bottomline">
+                            <p className='paragraph'>“{review.text}”</p>
+                            <div className="AuthDivData">
+                              <div className="AuthImg">
+                                <Image src={review.img} alt="prop2" width={80} height={80}  priority />
+                              </div>
                               <div className='AuthorDiv'>
                                 <h4>{review.author}</h4>
                                 <p>{review.date}</p>
                               </div>
-                              <p className="static-review-pagination">{index + 1} / {items.length}</p>
                             </div>
-                          </Card.Body>
-                        </Card>
-                    </Carousel.Item>
-                  ))}
-                </Carousel>
-              </div>
+                          
+                          {/* <div className="static-review-bottomline">
+                            
+                            <p className="static-review-pagination">{index + 1} / {items.length}</p>
+                          </div> */}
+                        </Card.Body>
+                      </Card>
+                  </Carousel.Item>
+                ))}
+              </Carousel>
             </div>
+          </div>
 
-
-
+          <div className="RightRevieDiv">
+            <div className="build">
+              <Image src="/Images/testimonial-bg.jpg" alt="prop2" width={444} height={444}  priority />
+            </div>
+            
 
           </div>
+
+
           
 
           

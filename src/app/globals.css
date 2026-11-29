@@ -3,6 +3,7 @@
   --background1: #FFFAF6;
   --foreground: #171717;
   --FtBGG: #334b3d;
+  --headerbg:#faf9f5;
   --primaryfonts: var(--font-plus-jakarta-sans), sans-serif;
   --secondaryfonts: var(--font-fraunces), serif;
   --primary-color:#161616;
@@ -15,6 +16,9 @@
   --e-transform-translateX: 50%;
   --wdtPrimaryColor: #d9ef82;
   --wdtAccentTxtColor: #FFFFFF;
+  --blue-color:#0486d6;
+  --dark-blue-color:#022c69;
+  --log-green-color:#59b50b;
 
 }
 
@@ -109,7 +113,10 @@ a {
   filter: brightness(0);
 }
 
-
+.HeroBtn{
+  position: relative;
+  z-index: 1;
+}
 .HeroBtn a{
   font-size: clamp(0.875rem, 0.8462rem + 0.1282vw, 1rem);
   padding: clamp(0.75rem, 0.6923rem + 0.2564vw, 1rem) clamp(2rem, 1.8328rem + 0.7643vw, 2.75rem);
