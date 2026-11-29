@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@iconify-react/uix": "gitlab:iconify-icons/react#uix",
+    "@vercel/speed-insights": "^2.1.1",
     "bootstrap": "^5.3.9",
     "framer-motion": "^14.14.0",
     "glightbox": "^3.3.1",

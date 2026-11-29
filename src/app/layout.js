@@ -3,6 +3,7 @@ import "./globals.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta-sans",
@@ -27,6 +28,8 @@ export default function RootLayout({ children }) {
       className={`${plusJakartaSans.variable} ${fraunces.variable}`}
     >
       <body>
+        <SpeedInsights/>
+        
         <Header/>
         {children}
         <Footer/>
