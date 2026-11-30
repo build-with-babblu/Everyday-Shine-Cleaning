@@ -17,9 +17,42 @@ const fraunces = Fraunces({
 });
 
 export const metadata = {
-  title: "Everyday Shine Cleaning | Professional Garden Cleaning Services",
-  description: "Looking for professional garden cleaning in Ilford? EverydayShine Group Ltd offers garden clearance, lawn maintenance, grass cutting and outdoor cleaning services. Get in touch today!",
-  keywords: "Garden Cleaning Ilford, Garden Maintenance Ilford, Garden Clearance Ilford, Lawn Mowing Ilford, Grass Cutting Ilford, Garden Tidy Up Ilford, Hedge Trimming Ilford, Outdoor Cleaning Ilford, Garden Cleaning Seven Kings, Garden Maintenance Goodmayes, Garden Clearance Barking, Lawn Mowing Chadwell Heath, Garden Services Newbury Park, Garden Cleaning Redbridge, Garden Maintenance East London ",
+
+  metadataBase: new URL("https://everyday-shine-cleaning.vercel.app"),
+
+  title: "Everyday Shine Cleaning | Garden Cleaning in Ilford",
+
+  description:
+    "Everyday Shine Cleaning provides professional garden cleaning, garden clearance, lawn maintenance, hedge trimming and weed removal services in Ilford, England.",
+
+  keywords: [
+    "Everyday Shine Cleaning",
+    "Garden Cleaning Ilford",
+    "Garden Clearance Ilford",
+    "Lawn Maintenance",
+    "Weed Removal",
+    "Hedge Trimming",
+  ],
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    title: "Everyday Shine Cleaning",
+    description:
+      "Professional garden cleaning and maintenance services in Ilford.",
+    url: "https://everyday-shine-cleaning.vercel.app/",
+    siteName: "Everyday Shine Cleaning",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+
 };
 
 export default function RootLayout({ children }) {
