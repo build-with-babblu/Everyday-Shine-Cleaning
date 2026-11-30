@@ -6,6 +6,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   &::before{
         position: absolute;
         content: "";
@@ -18,10 +19,11 @@
         -webkit-mask-position: bottom center;
         transform: rotate(180deg);
         --e-transform-flipY: -1;
-        background-color: #f71515;
+        background-color: #f0f0f0;
+        z-index: 3;
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
   }
-  &::after{
+  /* &::after{
         position: absolute;
         content: "";
         width: 100%;
@@ -35,7 +37,7 @@
         --e-transform-flipY: -1;
         background-color: #ebeae9;
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
-  }
+  } */
 }
 .GoogleReviewSec .ReviewData{
   display: grid;
@@ -60,11 +62,13 @@
   text-transform: uppercase;
   gap: 12px;
   font-size: 14px;
+  color: var(--foreground);
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .ReviewHeading h2{
   font-size: 56px;
   line-height: 1.2;
   font-weight: 600;
+  color: var(--primary-color);
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card{
   border: none;
@@ -79,6 +83,7 @@
   font-size: 22px;
   font-weight: 500;
   line-height: 1.2;
+  color: var(--primary-color);
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .static-review-stars {
   display: inline-flex;
@@ -92,7 +97,7 @@
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body p.paragraph{
   font-size: 18px;
-  font-weight: 400;
+  font-weight: 500;
   line-height: 28px;
   text-transform: capitalize;
   min-height: 90px;
@@ -103,6 +108,8 @@
   text-overflow: ellipsis;
   padding-right: 20px;
   margin-top: 18px !important;
+  color: var(--primary-color);
+  font-family: var(--primaryfonts);
 }
 .GoogleReviewSec .ReviewData .LeftRevieDiv .static-review-slider .static-review-card .card-body .AuthDivData{
   display: flex;
@@ -144,14 +151,14 @@
   &::after{
     content: "";
     position: absolute;
-    top: -120px;
+    top: 0;
     left: 0;
     right: 0;
     margin: 0 auto;
     background: url(/Images/testimonial-img.png) no-repeat;
     background-size: 100% 100%;
-    width: 710px;
-    height: 820px;
+    width: 100%;
+    height: 110%;
     z-index: 2;
   }
 }

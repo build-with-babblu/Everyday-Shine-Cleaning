@@ -626,7 +626,8 @@
 .HeroBottomDiv .btmcarddiv .btmcrd .text p{
     font-size: 13px;
     line-height: 20px;
-    font-weight: 400;
+    font-weight: 500;
+    color: var(--dark-blue-color);
 }
 
 /* HeroSection Ended  */
@@ -657,6 +658,7 @@
     font-weight: 600;
     font-size: 65px;
     line-height: 50px;
+    color: var(--primary-color);
 }
 .ExpertSection .ExpertData .Expert-holder{
     display: flex;
@@ -696,11 +698,13 @@
     font-weight: 600;
     line-height: 28px;
     text-align: center;
+    color: var(--primary-color);
 }
 .ExpertSection .ExpertData .Expert-holder :is(.left-container , .right-container ) .BoxItem p{
-    font-size: 17px;
-    font-weight: 400;
+    font-size: 16px;
+    font-weight: 500;
     line-height: 22px;
+    color: var(--dark-blue-color);
 }
 .ExpertSection .ExpertData .Expert-holder > div.center-container{
     flex-grow: 2;
@@ -856,7 +860,7 @@
 /* OurServicesSec Started  */
 
 .OurServicesSec{
-    padding: 150px 150px;
+    padding: 120px 150px 100px 150px;
 }
 .OurServicesSec .ServicesData {
     display: flex;
@@ -878,6 +882,7 @@
     font-weight: 600;
     line-height: 1.2;
     text-transform: capitalize;
+    color: var(--primary-color);
 }
 .OurServicesSec .ServicesData .ServicesCardData{
     display: grid;
@@ -938,7 +943,7 @@
 .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody{
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     padding: 0px 20px;
 }
 .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody h3{
@@ -948,10 +953,10 @@
     line-height: 32px;
 }
 .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody p{
-    color: var(--primary-color);
-    font-size: 18px;
-    line-height: 28px;
-    font-weight: 400;
+    color: var(--dark-blue-color);
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 500;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
@@ -1014,7 +1019,8 @@
 }
 .CallAwaySec .CallAwayData .AwayHeading p{
     font-size: 28px;
-    font-weight: 400;
+    font-weight: 500;
+    color: var(--dark-blue-color);
 }
 .CallAwaySec .CallAwayData .AwayCardDiv{
     display: grid;
@@ -1040,8 +1046,8 @@
     line-height: 32px;
 }
 .CallAwaySec .CallAwayData .AwayCardDiv .AwayCard p{
-    color: var(--primary-color);
-    font-weight: 400;
+    color: var(--dark-blue-color);
+    font-weight: 500;
     font-size: 16px;
 }
 .CallAwaySec .CallAwayData .AwayBtnDiv{
@@ -1103,6 +1109,8 @@
 .ContactUsSec .ContactUsData .ContRight h6{
     font-size: 30px;
     font-weight: 600;
+    color: var(--primary-color);
+    text-align: center;
 }
 .ContactUsSec .ContactUsData .ContRight form{
     display: flex;
@@ -1213,6 +1221,11 @@
     &:hover{
         background: var(--gradientbgHover);
     }
+}
+.ContactUsSec .ContactUsData .ContRight form .FrmBtnDiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 

@@ -96,7 +96,7 @@ function Header() {
               <Nav className="mx-auto nav-menu">
                 <Nav.Link href="/">Home</Nav.Link>
                 <Nav.Link href="/#About">About</Nav.Link>
-                <Nav.Link href="/#About">Services</Nav.Link>
+                <Nav.Link href="/#Services">Services</Nav.Link>
                 {/* <NavDropdown title="Services" id="services-dropdown" className="services-dropdown">
                   <NavDropdown.Item href="/#Services">Vertical Farming Solutions</NavDropdown.Item>
                   <NavDropdown.Item href="/#Services">Seasonal Gardening</NavDropdown.Item>
@@ -106,7 +106,7 @@ function Header() {
                   <NavDropdown.Item href="/#Services">Garden Installation</NavDropdown.Item>
                 </NavDropdown> */}
                 <Nav.Link href="/#Team">Teams</Nav.Link>
-                <Nav.Link target="_blank" href="/contact-us">Contact</Nav.Link>
+                <Nav.Link href="/#Contact">Contact</Nav.Link>
               </Nav>
               <div className="phone-box">
                 <div className="phone-icon">

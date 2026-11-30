@@ -1,0 +1,187 @@
+.TeamSection {
+  padding: 100px 0;
+  background: var(--headerbg);
+}
+.TeamSection .TeamSecData {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.TeamSection .TeamSecData .TeamHeading{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+.TeamSection .TeamSecData .TeamHeading h2{
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--afterbg);
+}
+.TeamSection .TeamSecData .TeamHeading h2 span{
+  color: var(--log-green-color);
+}
+.TeamSection .TeamSecData .TeamHeading p{
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: var(--afterbg);
+    max-width: 550px;
+    margin: 0 auto;
+}
+.TeamSection .TeamSecData .TeamItems{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard{
+    width: 100%;
+    max-width: 380px;
+    min-height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--lightgreen-bgg);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    &:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(24, 59, 36, 0.12);
+    }
+    &:hover .TeamImg img {
+        transform: scale(1.06);
+    }
+    &:hover .TeamBody .TeamSocial {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+    &:hover .TeamImg::after{
+        height: 250% !important;
+        transition: all 0.5s linear !important;
+        background-color: transparent;
+    }
+    &:hover .TeamBody .TeamSocial a:hover{
+        background-color: var(--background);
+        transform: translateY(-4px);
+    }
+
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamImg{
+    border-radius: 12px 12px 0px 0px;
+    overflow: hidden;
+    position: relative;
+     &::after{
+        content: "";
+        position: absolute;
+        width: 200% !important;
+        height: 0% !important;
+        left: 50% !important;
+        top: 50% !important;
+        background-color: rgba(255, 255, 255, .2);
+        transform: translate(-50%, -50%) rotate(-45deg);
+        z-index: 1;
+    }
+    &::before{
+        position: absolute;
+        content: "";
+        top: 100%;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        -webkit-transition: all .4s ease .2s;
+        transition: all .4s ease .2s;
+        z-index: 1;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamImg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s linear 0s;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody{
+    width: 100%;
+    min-height: 160px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody span.TeamRole {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--primary-color);
+    letter-spacing: 1.3;
+    font-family: var(--primaryfonts);
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody p {
+    font-size: 14px;
+    line-height: 1.7;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 50px;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody .TeamSocial {
+    position: absolute;
+    top: -56px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 100%;
+    transition: opacity 0.4s ease, transform 0.4s ease, visibility 0.4s ease;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(20px);
+    display: inline-flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    z-index: 1;
+    visibility: hidden;
+    visibility: hidden;
+    pointer-events: none;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody .TeamSocial a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--wdtPrimaryColor);
+    mask: url(/Images/propafter.svg);
+    mask-size: auto;
+    -webkit-mask-size: auto;
+    mask-position: center center;
+    -webkit-mask-position: center center;
+    mask-size: cover;
+    -webkit-mask-size: cover;
+    transition: all 0.3s ease;
+}
+.TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody .TeamSocial a svg{
+    color: var(--primary-color);
+}
+
+
+
+
+
+

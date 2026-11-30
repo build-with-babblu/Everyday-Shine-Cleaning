@@ -14,6 +14,7 @@ import { BiWorld } from "react-icons/bi";
 import { SlCalender } from "react-icons/sl";
 import { PiFlowerTulip, PiTreeEvergreenThin } from "react-icons/pi";
 import FAQ from "@/app/components/FAQ/FAQ";
+import Team, { TeamCard } from "@/app/components/Teams/Team";
 
 function Homepage() {
 
@@ -142,8 +143,8 @@ function Homepage() {
           <p>Transform your outdoor spaces with EverydayShine Group Ltd. From garden cleaning and weed removal to lawn care and garden maintenance, we help keep your outdoor spaces fresh, tidy and beautiful all year round.</p>
           <div className="GrassItems">
             <div className="GrassBTN">
-              <MainBTN Text="Explore Our Services" herfs="#" />
-              <MainBTN Text="Get a Free Quote" herfs="#" />
+              <MainBTN Text="Explore Our Services" herfs="#Services" />
+              <MainBTN Text="Get a Free Quote" herfs="#Contact" />
             </div>
             <h6>CLEANER GARDENS • GREENER TOMORROW</h6>
           </div>
@@ -157,7 +158,7 @@ function Homepage() {
       </div>
     </section>
 
-    <section className="AboutUsSec">
+    <section className="AboutUsSec" id="About">
       <Container fluid className="container-xl">
         <div className="AboutUsData">
 
@@ -173,12 +174,12 @@ function Homepage() {
                 <li><FaCheck size={12} /> Hedge Trimming & Pruning</li>
               </ul>
               <div className="Abtbtm">
-                <MainBTN Text="Explore Services" herfs="#" variant="dark" />
+                <MainBTN Text="Explore Services" herfs="#Services" variant="dark" />
                 <div className="Ctd">
                   <div className="icon"><MdOutlineLocalPhone size={24} /></div>
                   <div className="CtaLink">
                     <h6>Make A Call:</h6>
-                    <Link href="">+91-6868686545</Link>
+                    <Link href="tel:+44 7990269225">+44 7990269225</Link>
                   </div>
                 </div>
 
@@ -292,8 +293,8 @@ function Homepage() {
             <h2>Fast, Reliable Garden Cleaning & Yard Restoration</h2>
             <p>From overgrown yards and fallen leaves to stubborn weeds and green waste, our team handles the heavy lifting. We clear, trim, and refresh your outdoor space quickly, safely, and eco-friendly—leaving your garden spotless and ready to enjoy.</p>
             <div className="HeroBTNDiv">
-              <MainBTN Text="Book a Cleanup" herfs="#" variant="dark" />
-              <MainBTN Text="Get a Free Quote" herfs="#" variant="dark" />
+              <MainBTN Text="Book a Cleanup" herfs="tel:+447990269225" variant="dark" />
+              <MainBTN Text="Get a Free Quote" herfs="#Contact" variant="dark" />
             </div>
           </div>
           <div className="HeroRight">
@@ -393,16 +394,8 @@ function Homepage() {
                 <p>Responsible disposal and composting of all garden waste.</p>
               </div>
             </div>
-
-            
-
           </div>
-
-
-
-
         </div>
-
       </Container>
     </section>
 
@@ -465,7 +458,7 @@ function Homepage() {
               <SpanHead Text="OUR SERVICES"/>
               <h2>Complete Garden Cleanup</h2>
             </div>
-            <MainBTN Text="Request a Callback" herfs="#" />
+            <MainBTN Text="Request a Callback" herfs="#Contact" variant="dark"/>
           </div>
           <div className="ServicesCardData">
             {services.map((item) => (
@@ -506,17 +499,14 @@ function Homepage() {
             </div>
             
             <div className="AwayBtnDiv">
-              <Link className="Whatsapp" href="#"><FaWhatsapp size={24} /> Chat on WhatsApp</Link>
-              <Link className="Phone" href="#"><MdPhoneCallback /> Make a Call</Link>
-              <MainBTN Text="Make a Call" herfs="#" />
-              
+              <Link className="Whatsapp" target="_blank" href="https://wa.me/+447990269225"><FaWhatsapp size={24} /> Chat on WhatsApp</Link>
+              <MainBTN Text="Make a Call" herfs="tel:+447990269225" variant="dark" />
             </div>
-
           </div>
         </Container>
     </section>
 
-    <section className="ContactUsSec">
+    <section className="ContactUsSec" id="Contact">
       <div className="ContactUsData">
 
         <div className="ContLeft"></div>
@@ -591,10 +581,12 @@ function Homepage() {
                     required
                   >
                     <option value="">-- Choose an Services --</option>
-                    <option value="Wedding">Website</option>
-                    <option value="Pre-Wedding">Logo Design</option>
-                    <option value="Birthday">App Design</option>
-                    <option value="Maternity Shoot">Wordpress Website </option>
+                    <option value="farming">Vertical Farming Solutions</option>
+                    <option value="Seasonal">Seasonal Gardening</option>
+                    <option value="smart">Smart Gardening</option>
+                    <option value="comercial">Commercial Gardening </option>
+                    <option value="largescale">Large-Scale Gardening </option>
+                    <option value="newgarden">Garden Installation </option>
                     <option value="Other">Other</option>
                   </Form.Select>
                 </Form.Group>
@@ -636,25 +628,19 @@ function Homepage() {
 
             <Row>
               <Col md={12}>
-                <MainBTN Text="Submit Message" herfs="#" />
-                {/* <Button variant="success" type="submit" className="SubmitBTN">
-                  
-                </Button> */}
+              <div className="FrmBtnDiv">
+                <MainBTN Text="Submit Message" herfs="#" variant="dark" />
+              </div>
+                
               </Col>
             </Row>
           </Form>
         </div>
 
-
-
-
-
-
       </div>
-
-
-      
     </section>
+
+    <Team/>
 
     <section className="NextGenSection">
       <Container fluid className="container-xl">
@@ -664,7 +650,7 @@ function Homepage() {
           </div>
           <h2>Your Yard. Our Care. Spotless Results.</h2>
           <p>From overgrown yards and fallen leaves to stubborn weeds and heavy green waste, we handle the mess. Our experienced crew restores, trims, and refreshes your outdoor space so you can enjoy a clean garden again. </p>
-          <MainBTN Text="Get a Free Quote" herfs="#" />
+          <MainBTN Text="Get a Free Quote" herfs="tel:+447990269225" />
         </div>
       </Container>
       <div className="GenrationCount" key={statsRefreshKey}>
@@ -687,12 +673,6 @@ function Homepage() {
     </section>
 
     <FAQ/>
-
-      
-
-      
-
-
 
     </>
   )

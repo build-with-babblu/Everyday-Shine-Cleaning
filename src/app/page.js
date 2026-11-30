@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
     <Link
-        href="https://wa.me/916280035719"
+        href="https://wa.me/+447990269225"
         target="_blank"
         className="wa-float"
         title="Chat on WhatsApp"
