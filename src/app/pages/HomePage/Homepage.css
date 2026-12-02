@@ -1066,7 +1066,7 @@ div[class^="bubble-"] {
         width: 800px;
         height: 400px;
         background: url(/Images/agency.png)no-repeat;
-        background-size: cover;
+        background-size: 100% 100%;
     }
     &::before{
         position: absolute;
@@ -1085,6 +1085,7 @@ div[class^="bubble-"] {
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
   }
 }
+
 .OurServicesSec .ServicesData {
     display: flex;
     flex-direction: column;
@@ -1309,7 +1310,7 @@ div[class^="bubble-"] {
     grid-template-columns: 1fr 1fr;
     padding: 0px 50px;
 }
-.ContactUsSec .ContactUsData .ContRight{
+.ContRight{
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -1317,18 +1318,18 @@ div[class^="bubble-"] {
     padding: 40px 50px 50px 50px;
     border-radius: 30px;
 }
-.ContactUsSec .ContactUsData .ContRight h6{
+.ContRight h6{
     font-size: 30px;
     font-weight: 600;
     color: var(--primary-color);
     text-align: center;
 }
-.ContactUsSec .ContactUsData .ContRight form{
+.ContRight form{
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
-.ContactUsSec .ContactUsData .ContRight form .InptCntrl input{
+.ContRight form .InptCntrl input{
     padding: 17px 20px 17px 20px;
     width: 100%;
     height: 60px;
@@ -1351,14 +1352,14 @@ div[class^="bubble-"] {
     font-weight: 600;
     line-height: 26px;
 }
-.ContactUsSec .ContactUsData .ContRight form .InptCntrl input::placeholder{
+.ContRight form .InptCntrl input::placeholder{
     color: var(--primary-color);
     font-size: 14px;
     font-weight: 400;
     letter-spacing: 1.6px;
 }
 
-.ContactUsSec .ContactUsData .ContRight form .SlectCntrl .slcd{
+.ContRight form .SlectCntrl .slcd{
     padding: 17px 20px 17px 20px;
     width: 100%;
     height: 60px;
@@ -1382,11 +1383,11 @@ div[class^="bubble-"] {
     line-height: 26px;
     letter-spacing: 1.6px;
 }
-.ContactUsSec .ContactUsData .ContRight form .SlectCntrl .slcd option {
+.ContRight form .SlectCntrl .slcd option {
   color: var(--secondary-color);
 }
 
-.ContactUsSec .ContactUsData .ContRight form .InptCntrl .InptTextArea{
+ .ContRight form .InptCntrl .InptTextArea{
     padding: 17px 20px 17px 20px;
     width: 100%;
     border-radius: 10px 10px 10px 10px;
@@ -1409,16 +1410,16 @@ div[class^="bubble-"] {
     line-height: 26px;
     letter-spacing: 1.6px;
 }
-.ContactUsSec .ContactUsData .ContRight form .InptCntrl .InptTextArea::placeholder{
+ .ContRight form .InptCntrl .InptTextArea::placeholder{
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 1.6px;
     color: var(--primary-color);
 }
-.ContactUsSec .ContactUsData .ContRight form .InptCntrl .InptTextArea:focus{
+.ContRight form .InptCntrl .InptTextArea:focus{
     border-bottom: 1px solid var(--gold) !important;
 }
-.ContactUsSec .ContactUsData .ContRight form .SubmitBTN{
+ .ContRight form .SubmitBTN{
     width: 100%;
     background: var(--gradientbg);
     min-height: 52px;
@@ -1433,7 +1434,7 @@ div[class^="bubble-"] {
         background: var(--gradientbgHover);
     }
 }
-.ContactUsSec .ContactUsData .ContRight form .FrmBtnDiv{
+.ContRight form .FrmBtnDiv{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1604,6 +1605,22 @@ div[class^="bubble-"] {
         left: 0;
         border-radius: 50px;
     }
+     &::after{
+        position: absolute;
+        content: "";
+        width: 110%;
+        height: 30px;
+        top: -50px;
+        left: -50px;
+        -webkit-mask-image: url(/Images/mask.svg);
+        -webkit-mask-size: cover;
+        -webkit-mask-position: bottom center;
+        transform: rotate(0deg);
+        --e-transform-flipY: -1;
+        background-color: #f5f4ee;
+        z-index: 3;
+        transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
+  }
 }
 .ObsulateSection .ObsulateData{
     padding: 0px 200px;

@@ -1,14 +1,63 @@
-import React from 'react'
+"use client";
+import React, { useEffect, useState } from "react";
 import "./ContactUs.css"
 import Link from 'next/link'
 import FAQ from '@/app/components/FAQ/FAQ'
-import { SpanHead } from '../HomePage/Homepage'
+import { ContForm, SpanHead } from '../HomePage/Homepage'
 import { FaPhoneVolume } from 'react-icons/fa'
 import { MdAttachEmail } from 'react-icons/md'
 import { GrMapLocation } from 'react-icons/gr'
 import { SlCalender } from 'react-icons/sl'
 
 function ContactUs() {
+
+      // Booking Form Strted
+         const [formData, setFormData] = useState({
+         name: '',
+         email: '',
+         phone: '',
+         date: '',
+         eventType: '',
+         otherEvent: '',
+         message: '',
+       });
+     
+       // Replace with your WhatsApp business number (include country code, no '+' or spaces)
+       const whatsappNumber = '919914994135';
+     
+       const handleChange = (e) => {
+         const { name, value } = e.target;
+         setFormData((prev) => ({
+           ...prev,
+           [name]: value,
+         }));
+       };
+     
+       const handleSubmit = (e) => {
+         e.preventDefault();
+     
+         const selectedEvent =
+           formData.eventType === 'Other' ? formData.otherEvent : formData.eventType;
+     
+         // Format the message for WhatsApp
+         const text = `*New Photography Booking Inquiry* 📸
+           *Name:* ${formData.name}
+           *Email:* ${formData.email}
+           *Phone/WhatsApp:* ${formData.phone}
+           *Event Date:* ${formData.date}
+           *Event Type:* ${selectedEvent}
+           *Details:* ${formData.message}`;
+     
+         const encodedText = encodeURIComponent(text);
+         const whatsappUrl = `https://wa.me{whatsappNumber}?text=${encodedText}`;
+     
+         // Open WhatsApp in a new tab
+         window.open(whatsappUrl, '_blank');
+       }; 
+       // Booking Form Ended 
+
+
+
   return (
     <>
 
@@ -50,7 +99,26 @@ function ContactUs() {
             </div>
 
 
-            <div className="s"></div>
+            <div className="ContactBottomDiv">
+
+                <div className="LeftTexted">
+                    <SpanHead Text="Contact Us?"/>
+                    <h2>Have <span>Questions?</span> <br /> <span>Get in</span> Touch!</h2>
+                    <p>We take pride in serving our community and building lasting relationships with our clients.</p>
+                </div>
+                <div className="s">
+                    <ContForm
+                        handleSubmit={handleSubmit}
+                        formData={formData}
+                        handleChange={handleChange}
+                        />
+                </div>
+
+
+
+
+
+            </div>
 
 
 

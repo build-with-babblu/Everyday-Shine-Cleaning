@@ -466,6 +466,19 @@ function Homepage() {
       </Container>
     </section>
 
+    <section className="ObsulateSection">
+      <div className="ObsulateData">
+        <h2>Get your first <span>cleaning</span> <br /> <span>absolutely</span> for free.</h2>
+        <div className="ObsulateContact">
+          <MainBTN Text="Book a Free Demo" herfs="tel:+447990269225"  />
+          <div className="HelpContact">
+            <p>Need Help</p>
+            <Link href="tel:+447990269225">+447990269225</Link>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <GoogleReviews/>
 
     <section className="CallAwaySec">
@@ -508,150 +521,16 @@ function Homepage() {
 
     <section className="ContactUsSec" id="Contact">
       <div className="ContactUsData">
-
         <div className="ContLeft"></div>
-        <div className="ContRight">
-          <h6>Book A Free Consultaion</h6>
-          <Form onSubmit={handleSubmit}>
-            <Row >
-              <Col md={6}>
-                <Form.Group controlId="formName" className="InptCntrl">
-                  <Form.Control
-                    type="text"
-                    name="name"
-                    placeholder="Enter First Name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                  />
-                </Form.Group>
-              </Col>
-              <Col md={6}>
-                <Form.Group controlId="formName" className="InptCntrl">
-                  <Form.Control
-                    type="text"
-                    name="name"
-                    placeholder="Enter Last Name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                  />
-                </Form.Group>
-              </Col>
-
-              
-            </Row>
-
-            <Row >
-              <Col md={6}>
-                <Form.Group controlId="formPhone" className="InptCntrl">
-                  <Form.Control
-                    type="tel"
-                    name="phone"
-                    placeholder="Phone / WhatsApp"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                  />
-                </Form.Group>
-              </Col>
-
-              <Col md={6}>
-                <Form.Group controlId="formEmail" className="InptCntrl">
-                  <Form.Control
-                    type="email"
-                    name="email"
-                    placeholder="Enter Email Address"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                  />
-                </Form.Group>
-              </Col>
-            </Row>
-
-            <Row >
-              <Col md={formData.eventType === 'Other' ? 6 : 12}>
-                <Form.Group controlId="formEventType" className="SlectCntrl">
-                  <Form.Select
-                    name="eventType"
-                    className="slcd"
-                    value={formData.eventType}
-                    onChange={handleChange}
-                    required
-                  >
-                    <option value="">-- Choose an Services --</option>
-                    <option value="farming">Vertical Farming Solutions</option>
-                    <option value="Seasonal">Seasonal Gardening</option>
-                    <option value="smart">Smart Gardening</option>
-                    <option value="comercial">Commercial Gardening </option>
-                    <option value="largescale">Large-Scale Gardening </option>
-                    <option value="newgarden">Garden Installation </option>
-                    <option value="Other">Other</option>
-                  </Form.Select>
-                </Form.Group>
-              </Col>
-
-              {/* Conditional Input if "Other" is selected */}
-              {formData.eventType === 'Other' && (
-                <Col md={6}>
-                  <Form.Group controlId="formOtherEvent" className="InptCntrl">
-                    <Form.Control
-                      type="text"
-                      name="otherEvent"
-                      placeholder="Enter your event type"
-                      value={formData.otherEvent}
-                      onChange={handleChange}
-                      required
-                    />
-                  </Form.Group>
-                </Col>
-              )}
-            </Row>
-
-            <Row >
-              <Col md={12}>
-                <Form.Group controlId="formMessage" className="InptCntrl">
-                  <Form.Control
-                    as="textarea"
-                    name="message"
-                    className="InptTextArea"
-                    rows={5}
-                    placeholder="Tell us about your message…"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                  />
-                </Form.Group>
-              </Col>
-            </Row>
-
-            <Row>
-              <Col md={12}>
-              <div className="FrmBtnDiv">
-                <MainBTN Text="Request My Free Quote" herfs="#" variant="dark" />
-              </div>
-                
-              </Col>
-            </Row>
-          </Form>
-        </div>
-
+        <ContForm
+          handleSubmit={handleSubmit}
+          formData={formData}
+          handleChange={handleChange}
+        />
       </div>
     </section>
 
-    <section className="ObsulateSection">
-      <div className="ObsulateData">
-        <h2>Get your first <span>cleaning</span> <br /> <span>absolutely</span> for free.</h2>
-        <div className="ObsulateContact">
-          <MainBTN Text="Book a Free Demo" herfs="tel:+447990269225"  />
-          <div className="HelpContact">
-            <p>Need Help</p>
-            <Link href="tel:+447990269225">+447990269225</Link>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <Team/>
 
@@ -692,6 +571,129 @@ function Homepage() {
 }
 
 export default Homepage
+
+export function ContForm({ handleSubmit, formData, handleChange }) {
+  return <div className="ContRight">
+    <h6>Book A Free Consultaion</h6>
+    <Form onSubmit={handleSubmit}>
+      <Row>
+        <Col md={6}>
+          <Form.Group controlId="formName" className="InptCntrl">
+            <Form.Control
+              type="text"
+              name="name"
+              placeholder="Enter First Name"
+              value={formData.name}
+              onChange={handleChange}
+              required />
+          </Form.Group>
+        </Col>
+        <Col md={6}>
+          <Form.Group controlId="formName" className="InptCntrl">
+            <Form.Control
+              type="text"
+              name="name"
+              placeholder="Enter Last Name"
+              value={formData.name}
+              onChange={handleChange}
+              required />
+          </Form.Group>
+        </Col>
+
+
+      </Row>
+
+      <Row>
+        <Col md={6}>
+          <Form.Group controlId="formPhone" className="InptCntrl">
+            <Form.Control
+              type="tel"
+              name="phone"
+              placeholder="Phone / WhatsApp"
+              value={formData.phone}
+              onChange={handleChange}
+              required />
+          </Form.Group>
+        </Col>
+
+        <Col md={6}>
+          <Form.Group controlId="formEmail" className="InptCntrl">
+            <Form.Control
+              type="email"
+              name="email"
+              placeholder="Enter Email Address"
+              value={formData.email}
+              onChange={handleChange}
+              required />
+          </Form.Group>
+        </Col>
+      </Row>
+
+      <Row>
+        <Col md={formData.eventType === 'Other' ? 6 : 12}>
+          <Form.Group controlId="formEventType" className="SlectCntrl">
+            <Form.Select
+              name="eventType"
+              className="slcd"
+              value={formData.eventType}
+              onChange={handleChange}
+              required
+            >
+              <option value="">-- Choose an Services --</option>
+              <option value="farming">Vertical Farming Solutions</option>
+              <option value="Seasonal">Seasonal Gardening</option>
+              <option value="smart">Smart Gardening</option>
+              <option value="comercial">Commercial Gardening </option>
+              <option value="largescale">Large-Scale Gardening </option>
+              <option value="newgarden">Garden Installation </option>
+              <option value="Other">Other</option>
+            </Form.Select>
+          </Form.Group>
+        </Col>
+
+        {/* Conditional Input if "Other" is selected */}
+        {formData.eventType === 'Other' && (
+          <Col md={6}>
+            <Form.Group controlId="formOtherEvent" className="InptCntrl">
+              <Form.Control
+                type="text"
+                name="otherEvent"
+                placeholder="Enter your event type"
+                value={formData.otherEvent}
+                onChange={handleChange}
+                required />
+            </Form.Group>
+          </Col>
+        )}
+      </Row>
+
+      <Row>
+        <Col md={12}>
+          <Form.Group controlId="formMessage" className="InptCntrl">
+            <Form.Control
+              as="textarea"
+              name="message"
+              className="InptTextArea"
+              rows={5}
+              placeholder="Tell us about your message…"
+              value={formData.message}
+              onChange={handleChange}
+              required />
+          </Form.Group>
+        </Col>
+      </Row>
+
+      <Row>
+        <Col md={12}>
+          <div className="FrmBtnDiv">
+            <MainBTN Text="Request My Free Quote" herfs="#" variant="dark" />
+          </div>
+
+        </Col>
+      </Row>
+    </Form>
+  </div>;
+}
 
 export function ServicesCard({ href, title, description, image, number }) {
   return (
