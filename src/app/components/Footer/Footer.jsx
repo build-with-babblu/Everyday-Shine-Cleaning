@@ -55,7 +55,7 @@ function Footer() {
                   <li><Link href="#">About Us</Link></li>
                   <li><Link href="#">Our Services</Link></li>
                   <li><Link href="#">Our Team</Link></li>
-                  <li><Link href="#">Contact</Link></li>
+                  <li><Link href="/contact-us">Contact</Link></li>
                 </ul>
               </div>
 

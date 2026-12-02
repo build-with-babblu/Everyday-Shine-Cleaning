@@ -609,7 +609,7 @@ div[class^="bubble-"] {
 .HeroSection .HeroContData{
     display: grid;
     align-items: center;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: auto auto;
     grid-gap: 100px;
     padding: 0px 200px;
     z-index: 2;
@@ -619,6 +619,7 @@ div[class^="bubble-"] {
     display: flex;
     flex-direction: column;
     gap: 24px;
+    width: 100%;
 }
 .HeroSection .HeroContData .HeroLeft h2{
     font-size: 67px;
@@ -627,22 +628,54 @@ div[class^="bubble-"] {
     text-transform: capitalize;
     color: var(--primary-color);
 }
+.HeroSection .HeroContData .HeroLeft h2 span{
+    color: var(--log-green-color);
+}
 .HeroSection .HeroContData .HeroLeft p{
     font-size: 16px;
-    line-height: 30px;
-    font-weight: 500;
+    line-height: 28px;
+    font-weight: 600;
     text-transform: capitalize;
-    max-width: 750px;
+    max-width: 650px;
+    color: var(--dark-blue-color);
+}
+.HeroSection .HeroContData .HeroLeft p.bold{
+    font-size: 15px;
+    line-height: 28px;
+    font-weight: 400;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: #1e9e75;
+    background: #e3f5ef;
+    width: fit-content;
+}
+.HeroSection .HeroContData .HeroLeft .quick-contact-strip{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.HeroSection .HeroContData .HeroLeft .quick-contact-strip span{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+.HeroSection .HeroContData .HeroLeft .quick-contact-strip a{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
     color: var(--dark-blue-color);
 }
 .HeroSection .HeroContData .HeroLeft .HeroBTNDiv{
     display: flex;
     align-items: center;
     gap: 24px;
-    margin-top: 40px;
+    margin-top: 30px;
 }
 .HeroSection .HeroContData .HeroRight{
     position: relative;
+    display: flex;
+    justify-content: center;
 }
 .HeroSection .HeroContData .HeroRight img.brick{
     position: absolute;
@@ -661,9 +694,9 @@ div[class^="bubble-"] {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
+    gap: 8px;
     position: absolute;
-    width: 170px;
+    width: 240px;
     height: auto;
     padding: 24px 5px;
     text-align: center;
@@ -673,7 +706,7 @@ div[class^="bubble-"] {
 }
 .HeroSection .HeroContData .HeroRight .gd-cat.one{
     top: 60px;
-    left: -40%;
+    left: -25%;
     &::after{
         position: absolute;
         content: "";
@@ -726,6 +759,19 @@ div[class^="bubble-"] {
         background: url(/Images/pin.svg) no-repeat;
         z-index: 2;
     }
+}
+.HeroSection .HeroContData .HeroRight .gd-cat h6{
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-top: 12px !important;
+    
+}
+.HeroSection .HeroContData .HeroRight .gd-cat p{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--dark-blue-color);
+    text-align: end;
 }
 
 .HeroBottomDiv{
@@ -895,7 +941,7 @@ div[class^="bubble-"] {
     gap: 24px;
 }
 .WeWorkSection .WeWorkData .WeWorkHeading h2{
-   font-size: clamp(2rem, 1.6656rem + 1.5287vw, 3.5rem);
+   font-size: 52px;
    text-transform: capitalize;
    line-height: 1.2;
    font-weight: 600;
@@ -987,16 +1033,18 @@ div[class^="bubble-"] {
     font-weight: 600;
 }
 .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv h3{
-    font-size: 34px;
+    font-size: 28px;
     text-transform: capitalize;
     color: var(--wdtAccentTxtColor);
+    font-weight: 600;
 }
 .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv p{
-    font-size: 16px;
-    line-height: 28px;
+    font-size: 14px;
+    line-height: 26px;
     text-transform: capitalize;
-    color: var(--wdtAccentTxtColor);
+    color: var(--background1);
     max-width: 295px;
+    font-weight: 500;
 }
 
 
@@ -1008,28 +1056,65 @@ div[class^="bubble-"] {
 
 .OurServicesSec{
     padding: 120px 150px 100px 150px;
+    background-color: #F5F4EE;
+    position: relative;
+    &::after{
+        position: absolute;
+        content: "";
+        top: 50px;
+        left: 0;
+        width: 800px;
+        height: 400px;
+        background: url(/Images/agency.png)no-repeat;
+        background-size: cover;
+    }
+    &::before{
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 30px;
+        top: 0;
+        left: 0;
+        -webkit-mask-image: url(/Images/mask.svg);
+        -webkit-mask-size: cover;
+        -webkit-mask-position: bottom center;
+        transform: rotate(0deg);
+        --e-transform-flipY: -1;
+        background-color: var(--afterbg);
+        z-index: 3;
+        transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
+  }
 }
 .OurServicesSec .ServicesData {
     display: flex;
     flex-direction: column;
-    gap: 80px;
+    gap: 150px;
+    position: relative;
+    z-index: 1;
 }
-.OurServicesSec .ServicesData .ServicesHeading{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-.OurServicesSec .ServicesData .ServicesHeading .Lrtd {
+.OurServicesSec .ServicesData .Lrtd {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 20px;
 }
-.OurServicesSec .ServicesData .ServicesHeading .Lrtd h2{
+.OurServicesSec .ServicesData .Lrtd h2{
     font-size: 52px;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.2;
     text-transform: capitalize;
     color: var(--primary-color);
+    text-align: center;
+}
+.OurServicesSec .ServicesData .Lrtd h2 span{
+    color: var(--log-green-color);
+}
+.OurServicesSec .ServicesData .Lrtd p{
+    color: var(--dark-blue-color);
+    font-size: 16px;
+    font-weight: 500;
+    max-width: 600px;
+    text-align: center;
 }
 .OurServicesSec .ServicesData .ServicesCardData{
     display: grid;
@@ -1525,7 +1610,7 @@ div[class^="bubble-"] {
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 40px;
     z-index: 1;
 }
 .ObsulateSection .ObsulateData h2{
@@ -1536,6 +1621,35 @@ div[class^="bubble-"] {
 }
 .ObsulateSection .ObsulateData h2 span{
     color: var(--log-green-color);
+}
+.ObsulateSection .ObsulateData .ObsulateContact{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.ObsulateSection .ObsulateData .ObsulateContact .HelpContact{
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 2px;
+}
+.ObsulateSection .ObsulateData .ObsulateContact .HelpContact p{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--wdtAccentTxtColor);
+    text-transform: capitalize;
+    text-align: end;
+}
+.ObsulateSection .ObsulateData .ObsulateContact .HelpContact a{
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--wdtAccentTxtColor);
+    transition: all 0.3s ease-in-out;
+    &:hover{
+        color: var(--log-green-color);
+        transform: scale(1.1);
+        
+    }
 }
 
 

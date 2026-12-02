@@ -1,20 +1,17 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import "./Homepage.css"
-import { Button, Col, Container, Form, Row } from "react-bootstrap";
-import { GiFireFlower, GiGardeningShears, GiStumpRegrowth, GiVineLeaf } from "react-icons/gi";
+import {  Col, Container, Form, Row } from "react-bootstrap";
 import Link from "next/link";
-import { FaCheck, FaClock, FaPhoneAlt, FaPlay, FaStaylinked, FaTree, FaWhatsapp } from "react-icons/fa";
+import { FaAward, FaBroom, FaBuilding, FaCalendarCheck, FaCheck, FaClock, FaHome, FaPhoneAlt, FaPlay, FaSlidersH, FaStaylinked, FaTree, FaUsers } from "react-icons/fa";
 import Image from "next/image";
 import { MdCleanHands, MdCleaningServices, MdOutlineAgriculture, MdOutlineLocalPhone, MdPhoneCallback } from "react-icons/md";
 import "glightbox/dist/css/glightbox.min.css";
 import CountUp from "react-countup";
 import GoogleReviews from "@/app/components/GoogleReview/GoogleReviews";
-import { BiWorld } from "react-icons/bi";
-import { SlCalender } from "react-icons/sl";
 import { PiFlowerTulip, PiTreeEvergreenThin } from "react-icons/pi";
 import FAQ from "@/app/components/FAQ/FAQ";
-import Team, { TeamCard } from "@/app/components/Teams/Team";
+import Team from "@/app/components/Teams/Team";
 import { SiCcleaner } from "react-icons/si";
 
 function Homepage() {
@@ -280,35 +277,41 @@ function Homepage() {
         <div className="HeroContData">
           <div className="HeroLeft">
             <SpanHead Text="Why Choose Us?"/>
-            <h2>The EveryShine <br /> Difference.</h2>
-            <p>We go beyond everyday cleaning to deliver a service you can rely on.</p>
+            <h2>The EveryShine <br /> <span>Difference</span>.</h2>
+            <p>We go beyond everyday surface cleaning to deliver a spotless, hygienic home or workplace across Ilford and East London that you can truly rely on.</p>
+            <p className="bold">Registered UK Cleaning Specialists • <strong>EverydayShine Group Ltd</strong> (Co. No. 17583076)</p>
             <div className="HeroBTNDiv">
-              <MainBTN Text="Book a Cleanup" herfs="tel:+447990269225" variant="dark" />
+              <MainBTN Text="Book Online" herfs="tel:+447990269225" variant="dark" />
               <MainBTN Text="Get a Free Quote" herfs="#Contact" variant="dark" />
+            </div>
+            <div className="quick-contact-strip">
+              <FaPhoneAlt color="#1e9e75" />
+              <span>Need urgent cleaning in IG3 &amp; surrounding areas? Call </span>
+              <Link href="tel:+447990269225">+44 7990 269225</Link>
             </div>
           </div>
           <div className="HeroRight">
              <Image className="hro" src="/Images/hero-img.png" alt="hero-img" width={500} height={800}  priority />
              <Image className="brick" src="/Images/brick-3.png" alt="brick-3" width={500} height={400}  priority />
             <div className="gd-cat one animated">
-              <Image src="/Images/choose1.svg" alt="choose1.svg" width={40} height={40}  priority />
-              <h6>Professional Team</h6>
-              <p>Dedicated people who care about the details.</p>
+              <FaUsers size={35} />
+              <h6>Vetted & Insured Team</h6>
+              <p>Background-checked UK professionals who treat your property with respect and care.</p>
             </div>
             <div className="gd-cat two animated">
-              <Image src="/Images/choose2.svg" alt="choose2.svg" width={40} height={40}  priority />
-              <h6>Reliable Service</h6>
-              <p>Flexible cleaning schedules to suit your needs.</p>
+              <FaCalendarCheck size={35} />
+              <h6>Reliable & Flexible</h6>
+              <p>Daily, weekly, bi-weekly, or short-notice schedules tailored around your routine.</p>
             </div>
             <div className="gd-cat three animated">
-              <Image src="/Images/choose3.svg" alt="choose3.svg" width={40} height={40}  priority />
-              <h6>Quality Results</h6>
-              <p>High standards across every cleaning task.</p>
+              <FaAward size={35} />
+              <h6>100% Spotless Guarantee</h6>
+              <p>Strict checklist standards on every job—if anything is missed, we re-clean free.</p>
             </div>
             <div className="gd-cat four animated">
-              <Image src="/Images/choose4.svg" alt="choose4.svg" width={40} height={40}  priority />
-              <h6>Tailored Solutions</h6>
-              <p>Services designed around your property and requirements.</p>
+              <FaSlidersH size={35} />
+              <h6>Tailored Cleaning Plans</h6>
+              <p>Custom solutions for homes, landlords, carpets, and commercial offices.</p>
             </div>
           </div>
         </div>
@@ -323,29 +326,29 @@ function Homepage() {
 
           <div className="btmcrd">
             <div className="icon">
-              <GiGardeningShears size={45} />
+              <FaHome size={45} />
             </div>
             <div className="text">
-              <h4>Precision Hedge & Bush Trimming</h4>
-              <p>We shape overgrown hedges, shrubs, and branches to keep your yard neat and healthy.</p>
+              <h4>Domestic & Deep Cleaning</h4>
+              <p>Thorough regular housekeeping, kitchen degreasing, and full-home deep sanitization.</p>
             </div>
           </div>
           <div className="btmcrd">
             <div className="icon">
-              <MdOutlineAgriculture size={45} />
+              <FaBroom size={45}/>
             </div>
             <div className="text">
-              <h4>Complete Lawn Mowing & Cleanup</h4>
-              <p>Fast, thorough grass cutting, edging, and leaf clearing for a spotless outdoor space.</p>
+              <h4>End of Tenancy & Carpet Care</h4>
+              <p>Inspection-ready move-out cleans and deep stain extraction for spotless carpets.</p>
             </div>
           </div>
           <div className="btmcrd">
             <div className="icon">
-              <GiStumpRegrowth size={45}/>
+              <FaBuilding size={45}/>
             </div>
             <div className="text">
-              <h4>Overgrown Clearance & Stump Care</h4>
-              <p>Safe removal of weeds, dead roots, and heavy garden waste to refresh your soil</p>
+              <h4>Commercial & Office Cleaning</h4>
+              <p>Reliable daily or out-of-hours cleaning for offices, retail spaces, and buildings.</p>
             </div>
           </div>
 
@@ -397,7 +400,7 @@ function Homepage() {
       <div className="WeWorkData">
         <div className="WeWorkHeading">
           <SpanHead Extraclass="white" Text="How It Works"/>
-          <h2>A Simple Way to Enjoy a Cleaner Space.</h2>
+          <h2>A Simple Way to Enjoy <br /> a Cleaner Space.</h2>
         </div>
         <div className="WeWorkItems">
           <div className="WorkProposalDiv">
@@ -447,14 +450,13 @@ function Homepage() {
      <section id="Services" className="OurServicesSec">
       <Container fluid>
         <div className="ServicesData">
-          <div className="ServicesHeading">
-            <div className="Lrtd">
-              <SpanHead Text="OUR SERVICES"/>
-              <h2>Complete Cleaning Solutions for Every Space.</h2>
-              <p>From your home to your workplace and garden, we provide dependable cleaning services designed around your needs.</p>
-            </div>
+          <div className="Lrtd">
+            <SpanHead Text="OUR SERVICES"/>
+            <h2>Complete Cleaning <span>Solutions</span> <br /> for <span>Every</span> Space.</h2>
+            <p>From your home to your workplace and garden, we provide dependable cleaning services designed around your needs.</p>
             <MainBTN Text="Request a Callback" herfs="#Contact" variant="dark"/>
           </div>
+            
           <div className="ServicesCardData">
             {services.map((item) => (
               <ServicesCard key={item.id} {...item} />
@@ -641,9 +643,9 @@ function Homepage() {
     <section className="ObsulateSection">
       <div className="ObsulateData">
         <h2>Get your first <span>cleaning</span> <br /> <span>absolutely</span> for free.</h2>
-        <div className="s">
+        <div className="ObsulateContact">
           <MainBTN Text="Book a Free Demo" herfs="tel:+447990269225"  />
-          <div className="d">
+          <div className="HelpContact">
             <p>Need Help</p>
             <Link href="tel:+447990269225">+447990269225</Link>
           </div>
