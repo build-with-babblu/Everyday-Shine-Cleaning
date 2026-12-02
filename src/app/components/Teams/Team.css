@@ -28,7 +28,7 @@
     line-height: 1.6;
     font-weight: 400;
     color: var(--afterbg);
-    max-width: 550px;
+    max-width: 850px;
     margin: 0 auto;
 }
 .TeamSection .TeamSecData .TeamItems{
@@ -76,6 +76,8 @@
     border-radius: 12px 12px 0px 0px;
     overflow: hidden;
     position: relative;
+    width: 100%;
+    height: 350px;
      &::after{
         content: "";
         position: absolute;
@@ -107,6 +109,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top;
     transition: all 0.3s linear 0s;
 }
 .TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody{
@@ -120,7 +123,7 @@
 }
 .TeamSection .TeamSecData .TeamItems .TeamCard .TeamBody span.TeamRole {
     display: inline-block;
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 600;
     color: var(--primary-color);
     letter-spacing: 1.3;

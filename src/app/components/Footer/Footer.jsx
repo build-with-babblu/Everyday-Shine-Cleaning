@@ -1,6 +1,5 @@
 import React from 'react'
 import "./Footer.css"
-import { Container } from 'react-bootstrap'
 import Link from 'next/link'
 import { FaFacebook, FaLinkedinIn } from 'react-icons/fa'
 import { IoLogoInstagram } from 'react-icons/io'
@@ -63,11 +62,12 @@ function Footer() {
               <div className="SerbLinkItem">
                 <h6>Services</h6>
                 <ul>
-                  <li><Link href="#">Garden Cleaning</Link></li>
-                  <li><Link href="#">Lawn Maintenance</Link></li>
-                  <li><Link href="#">Weed Removal</Link></li>
-                  <li><Link href="#">Garden Clearance</Link></li>
-                  <li><Link href="#">Hedge Trimming</Link></li>
+                  <li><Link href="/domasticcleaning">Domestic Cleaning</Link></li>
+                  <li><Link href="/commercialcleaning">Commercial Cleaning</Link></li>
+                  <li><Link href="/deepcleaning">Deep Cleaning</Link></li>
+                  <li><Link href="/endoftenancycleaning">End of Tenancy Cleaning</Link></li>
+                  <li><Link href="/officecleaning">Office Cleaning</Link></li>
+                  <li><Link href="/gardencleaning">Garden Cleaning</Link></li>
                 </ul>
               </div>
 

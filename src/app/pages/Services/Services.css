@@ -1,0 +1,194 @@
+.DomasticCleaningSec{
+    padding: 100px 0;
+    background: url('/images/Domestic-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:after{
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+}
+.Commercial-Cleaning{
+    background: url('/images/Commercial-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+}
+.Deep-Cleaning{
+    background: url('/images/Deep-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+}
+.Tenancy-Cleaning{
+    background: url('/images/Tenancy-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+}
+.Office-Cleaning{
+    background: url('/images/Office-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+}
+.Garden-Cleaning{
+    background: url('/images/Garden-Cleaning.jpg') no-repeat center center;
+    background-size: cover;
+}
+.DomasticCleaningSec .DomasticHeading{
+    position: relative;
+    z-index: 2;
+    background-color: var(--lightgreen-bgg);
+    width: 100%;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.DomasticCleaningSec .DomasticHeading h2{
+    text-transform: uppercase;
+    letter-spacing: 3.6px;
+    font-weight: 700;
+}
+
+.DomasticIncludeSec{
+    position: relative;
+    padding: 100px 0;
+    background: var(--headerbg);
+}
+.DomasticIncludeSec .Included-Data{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.DomasticIncludeSec .Included-Data .DomasticHeading{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.DomasticIncludeSec .Included-Data .DomasticHeading h3{
+    font-size: 56px;
+    font-weight: 700;
+    color: #202723;
+    text-transform: uppercase;
+}
+.DomasticIncludeSec .Included-Data .DomasticHeading h3 span{
+    color: var(--log-green-color);
+}
+.DomasticIncludeSec .Included-Data .DomasticHeading p{
+    width: 100%;
+    max-width: 810px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--dark-blue-color);
+}
+
+
+
+.Included-Data-Card{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+.Included-Data-Card h6{
+    font-size: 32px;
+    text-transform: capitalize;
+    text-align: center;
+    letter-spacing: 1.8px;
+    font-weight: 700;
+    color: #202723;
+}
+.Included-Data-Card h6 span{
+    color: var(--log-green-color);
+}
+
+.SerCardsData{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 60px;
+
+}
+.SerCardsData .ServicesCard{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.5);
+    &:hover .ServsPic img{
+        transform: scale(1.1);
+    }
+    &:hover .ServsPic::after{
+        height: 250% !important;
+        transition: all 0.5s linear !important;
+        background-color: transparent;
+    }
+}
+.SerCardsData .ServicesCard .ServsPic{
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+     &::after{
+        content: "";
+        position: absolute;
+        width: 200% !important;
+        height: 0% !important;
+        left: 50% !important;
+        top: 50% !important;
+        background-color: rgba(255, 255, 255, .2);
+        transform: translate(-50%, -50%) rotate(-45deg);
+        z-index: 1;
+    }
+    &::before{
+        position: absolute;
+        content: "";
+        top: 100%;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        -webkit-transition: all .4s ease .2s;
+        transition: all .4s ease .2s;
+        z-index: 1;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+.SerCardsData .ServicesCard .ServsPic img{
+    border-radius: 20px;
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    min-height: 300px;
+    max-height: 300px;
+    transition: all 0.3s linear 0s;
+}
+.SerCardsData .ServicesCard .ServsBody{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0px 20px;
+}
+.SerCardsData .ServicesCard .ServsBody h3{
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 32px;
+}
+.SerCardsData .ServicesCard .ServsBody p{
+    color: var(--dark-blue-color);
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 500;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

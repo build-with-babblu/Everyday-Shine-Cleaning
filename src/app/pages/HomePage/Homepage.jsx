@@ -6,7 +6,7 @@ import { GiFireFlower, GiGardeningShears, GiStumpRegrowth, GiVineLeaf } from "re
 import Link from "next/link";
 import { FaCheck, FaClock, FaPhoneAlt, FaPlay, FaStaylinked, FaTree, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
-import { MdOutlineAgriculture, MdOutlineLocalPhone, MdPhoneCallback } from "react-icons/md";
+import { MdCleanHands, MdCleaningServices, MdOutlineAgriculture, MdOutlineLocalPhone, MdPhoneCallback } from "react-icons/md";
 import "glightbox/dist/css/glightbox.min.css";
 import CountUp from "react-countup";
 import GoogleReviews from "@/app/components/GoogleReview/GoogleReviews";
@@ -15,15 +15,16 @@ import { SlCalender } from "react-icons/sl";
 import { PiFlowerTulip, PiTreeEvergreenThin } from "react-icons/pi";
 import FAQ from "@/app/components/FAQ/FAQ";
 import Team, { TeamCard } from "@/app/components/Teams/Team";
+import { SiCcleaner } from "react-icons/si";
 
 function Homepage() {
 
 
   const generationStats = [
-    { id: 1, value: 450, suffix: "+", label: "Gardens Cleared" },
-    { id: 2, value: 100, suffix: "%", label: "Eco-Friendly Disposal" },
-    { id: 3, value: 380, suffix: "+", label: "Happy Homeowners" },
-    { id: 4, value: 5, suffix: "+", label: "Years Experience" },
+    { id: 1, value: 150, suffix: "+", label: "Happy Customers" },
+    { id: 2, value: 100, suffix: "%", label: "Service Guarantee" },
+    { id: 3, value: 30, suffix: "+", label: "Cleaners" },
+    { id: 4, value: 1000, suffix: "", label: "Cleans Completed" },
   ];
   const [statsRefreshKey, setStatsRefreshKey] = useState(0);
 
@@ -83,51 +84,52 @@ function Homepage() {
   const services = [
   {
     id: 1,
-    href: "#",
+    href: "/domasticcleaning",
     number: "01",
-    title: "Residential Yard Cleanup",
-    description: "Thorough clearing and care for family home gardens.",
-    image: "/Images/Service-1.jpg",
+    title: "Domestic Cleaning",
+    description: "Keep your home fresh, comfortable and beautifully clean.",
+    image: "/Images/Service-11.jpg",
   },
+  
   {
     id: 2,
-    href: "#",
+    href: "/commercialcleaning",
     number: "02",
-    title: "Seasonal Leaf & Debris",
-    description: "Complete fall and spring clearing for spotless beds.",
-    image: "/Images/Service-2.jpg",
+    title: "Commercial Cleaning",
+    description: "Professional cleaning solutions for business premises.",
+    image: "/Images/Service-12.jpg",
   },
   {
     id: 3,
-    href: "#",
+    href: "/deepcleaning",
     number: "03",
-    title: "Weed & Overgrowth Removal",
-    description: "Deep root weeding and clearing for neglected yards.",
-    image: "/Images/Service-3.jpg",
+    title: "Deep Cleaning",
+    description: "A detailed clean for those hard-to-reach areas.",
+    image: "/Images/Service-13.jpg",
   },
   {
     id: 4,
-    href: "#",
+    href: "/endoftenancycleaning",
     number: "04",
-    title: "Lawn Mowing & Edging",
-    description: "Precision grass cutting and sharp border trimming.",
-    image: "/Images/Service-4.jpg",
+    title: "End of Tenancy Cleaning",
+    description: "Leave your property spotless and move-out ready.",
+    image: "/Images/Service-14.jpg",
   },
   {
     id: 5,
-    href: "#",
+    href: "/officecleaning",
     number: "05",
-    title: "Commercial Grounds Care",
-    description: "Scheduled outdoor maintenance for offices and large properties.",
-    image: "/Images/Service-5.jpg",
+    title: "Office Cleaning",
+    description: "Create a cleaner and more welcoming workplace.",
+    image: "/Images/Service-15.jpg",
   },
   {
     id: 6,
-    href: "#",
+    href: "/gardencleaning",
     number: "06",
-    title: "Turf & Lawn Restoration",
-    description: "Fresh sod laying and bare-patch lawn recovery.",
-    image: "/Images/Service-6.jpg",
+    title: "Garden Cleaning",
+    description: "Refresh your outdoor space with expert garden care.",
+    image: "/Images/Service-16.jpg",
   },
 ];
 
@@ -137,23 +139,34 @@ function Homepage() {
     <section className="GrassrootSection GrasSSec1">
       <div className="GrassRootData">
         <div className="GrassContentData">
-          <SpanHead Extraclass="white" Text="PROFESSIONAL GARDEN CARE SERVICES IN ILFORD"/>
-          <h2>A Cleaner Garden, A Greener Lifestyle.</h2>
-          <h5>Let Your Garden Shine Every Day!</h5>
-          <p>Transform your outdoor spaces with EverydayShine Group Ltd. From garden cleaning and weed removal to lawn care and garden maintenance, we help keep your outdoor spaces fresh, tidy and beautiful all year round.</p>
+          <SpanHead Extraclass="white" Text="PROFESSIONAL CLEANING SERVICES IN ILFORD"/>
+          <h2>A Cleaner Space. A Brighter Everyday.</h2>
+          <h5>Professional Cleaning for Homes, Businesses & Gardens.</h5>
+          <p>From spotless homes and productive workplaces to beautifully maintained gardens, we make every space feel fresh, clean and welcoming.</p>
           <div className="GrassItems">
             <div className="GrassBTN">
-              <MainBTN Text="Explore Our Services" herfs="#Services" />
-              <MainBTN Text="Get a Free Quote" herfs="#Contact" />
+              <MainBTN Text="Book a Cleaning" herfs="#Services" />
+              <MainBTN Text="Get a Quote" herfs="#Contact" />
             </div>
-            <h6>CLEANER GARDENS • GREENER TOMORROW</h6>
+            <h6>Reliable · Professional · Exceptional Results</h6>
           </div>
         </div>
-        <div className="GrassAnivtDiv">
-          <Image src="/Images/leaf.webp" alt="blof" width={90} height={90}  priority />
-          <Image src="/Images/leaf.webp" alt="blof" width={60} height={60}  priority />
-          <Image src="/Images/leaf.webp" alt="blof" width={90} height={90}  priority />
-          <Image src="/Images/leaf.webp" alt="blof" width={60} height={60}  priority />
+        <div className="bubbleContainer">
+            <div className="bubble-1"></div>
+            <div className="bubble-2"></div>
+            <div className="bubble-3"></div>
+            <div className="bubble-4"></div>
+            <div className="bubble-5"></div>
+            <div className="bubble-6"></div>
+            <div className="bubble-7"></div>
+            <div className="bubble-8"></div>
+            <div className="bubble-9"></div>
+            <div className="bubble-10"></div>
+            <div className="bubble-11"></div>
+            <div className="bubble-12"></div>
+            <div className="bubble-13"></div>
+            <div className="bubble-14"></div>
+            <div className="bubble-15"></div>
         </div>
       </div>
     </section>
@@ -163,31 +176,28 @@ function Homepage() {
         <div className="AboutUsData">
 
           <div className="LeftAbutDiv">
-            <SpanHead Text="ABOUT OUR SERVICES"/>
-            <h2>We Keep Your Garden Clean, Fresh & Beautiful.</h2>
-            <p>At Garlex, we provide professional garden cleaning and maintenance services to keep your outdoor spaces neat, healthy and beautiful. From removing dry leaves and unwanted weeds to lawn cleaning and seasonal garden care, we make every corner of your garden look its best.</p>
-            <div className="AbtCard">
-              <ul>
-                <li><FaCheck size={12} /> Garden Cleaning & Waste Removal</li>
-                <li><FaCheck size={12} /> Weed Removal & Garden Clearing</li>
-                <li><FaCheck size={12} /> Lawn Cleaning & Maintenance</li>
-                <li><FaCheck size={12} /> Hedge Trimming & Pruning</li>
-              </ul>
-              <div className="Abtbtm">
-                <MainBTN Text="Explore Services" herfs="#Services" variant="dark" />
-                <div className="Ctd">
-                  <div className="icon"><MdOutlineLocalPhone size={24} /></div>
-                  <div className="CtaLink">
-                    <h6>Make A Call:</h6>
-                    <Link href="tel:+44 7990269225">+44 7990269225</Link>
-                  </div>
-                </div>
-
-              </div>
-            </div>
+            <SpanHead Text="ABOUT EVERYSHINE CLEANING"/>
+            <h2>We Make <span>Every Space Feel </span> Fresh, Clean & <span>Welcoming</span> </h2>
+            <p>At EverydayShine Cleaning, we believe a clean environment makes everyday life better. We provide reliable and professional cleaning solutions designed to keep your home and workplace spotless, hygienic and comfortable.</p>
+            <p>Whether you need regular domestic cleaning, a detailed deep clean, commercial property cleaning or carpet care, our team is committed to delivering exceptional results with attention to every detail.</p>
+            <MainBTN Text="Discover Our Story" herfs="#Services" variant="dark" />
           </div>
 
           <div className="MidAbutDiv">
+            <div className="Smabtcard">
+              <div className="icon">
+                <MdCleaningServices size={28}/>
+              </div>
+              <h4>Domestic Cleaning</h4>
+              <p>Keep your home fresh, tidy and spotless with our reliable regular and one-time domestic cleaning services.</p>
+            </div>
+            <div className="Smabtcard">
+              <div className="icon">
+                <SiCcleaner size={28}/>
+              </div>
+              <h4>Commercial Cleaning</h4>
+              <p>Create a cleaner and healthier workplace with professional cleaning solutions tailored to your business.</p>
+            </div>
             <div className="Smabtcard">
               <div className="icon">
                 <PiFlowerTulip size={28}/>
@@ -195,23 +205,13 @@ function Homepage() {
               <h4>Garden Cleaning</h4>
               <p>We remove dry leaves, dirt, debris and unwanted garden waste to keep your outdoor spaces clean and fresh.</p>
             </div>
-            <div className="Smabtcard">
-              <div className="icon">
-                <PiTreeEvergreenThin size={28} />
-              </div>
-              <h4>Lawn & Hedge Care</h4>
-              <p>Keep your lawn neat and healthy with regular grass cutting, hedge trimming and seasonal maintenance.</p>
-            </div>
-            <div className="picture">
-              <Image src="/Images/blog2.jpg" alt="blog2" width={400} height={200}  priority />
-            </div>
           </div>
 
           <div className="RytAbutDiv">
-            <Image src="/Images/blof.webp" alt="blof" width={400} height={200}  priority />
+            <Image src="/Images/blof.jpg" alt="blof" width={500} height={500}  priority />
             <div className="Expdiv">
-              <h5>5+</h5>
-              <p>Years Of Experience</p>
+              <h5>5+ <span>Years</span></h5>
+              <p>of Cleaning Experience</p>
             </div>
           </div>
 
@@ -224,62 +224,51 @@ function Homepage() {
         <div className="ExploreTrack">
           {[...Array(2)].map((_, i) => (
             <React.Fragment key={i}>
-              <Link href="#">Garden Clearance & Cleanup</Link>
+              <Link href="#">Domestic Cleaning</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Seasonal Leaf & Debris Removal</Link>
+              <Link href="#">Commercial Cleaning</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Overgrown Yard Restoration</Link>
+              <Link href="#">Deep Cleaning</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Hedge & Bush Trimming</Link>
+              <Link href="#">Kitchen & Bathroom Cleaning</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Weed Removal & Mulching</Link>
+              <Link href="#">End Of Tenancy Cleaning</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Green Waste Disposal</Link>
+              <Link href="#">Attention To Every Detail</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Lawn Mowing & Edging</Link>
+              <Link href="#">Flexible Booking Options</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Patio & Driveway Pressure Washing</Link>
+              <Link href="#">Trusted Cleaning Professionals</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Eco-Friendly Garden Care</Link>
+              <Link href="#">Fresh & Hygienic Spaces</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">100% Organic Waste Recycling</Link>
+              <Link href="#">Reliable Cleaning Services</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Residential & Commercial Maintenance</Link>
+              <Link href="#">Free No-Obligation Quotes</Link>
               <Link href="#">
-                <GiGardeningShears />
+                <MdCleanHands />
               </Link>
-              <Link href="#">Insured & Reliable Team</Link>
-              <Link href="#">
-                <GiGardeningShears />
-              </Link>
-              <Link href="#">Same-Day Yard Cleanup</Link>
-              <Link href="#">
-                <GiGardeningShears />
-              </Link>
-              <Link href="#">Free On-Site Quotes</Link>
-              <Link href="#">
-                <GiGardeningShears />
-              </Link>
+              
             </React.Fragment>
           ))}
         </div>
@@ -290,8 +279,9 @@ function Homepage() {
       <Container fluid>
         <div className="HeroContData">
           <div className="HeroLeft">
-            <h2>Fast, Reliable Garden Cleaning & Yard Restoration</h2>
-            <p>From overgrown yards and fallen leaves to stubborn weeds and green waste, our team handles the heavy lifting. We clear, trim, and refresh your outdoor space quickly, safely, and eco-friendly—leaving your garden spotless and ready to enjoy.</p>
+            <SpanHead Text="Why Choose Us?"/>
+            <h2>The EveryShine <br /> Difference.</h2>
+            <p>We go beyond everyday cleaning to deliver a service you can rely on.</p>
             <div className="HeroBTNDiv">
               <MainBTN Text="Book a Cleanup" herfs="tel:+447990269225" variant="dark" />
               <MainBTN Text="Get a Free Quote" herfs="#Contact" variant="dark" />
@@ -301,20 +291,24 @@ function Homepage() {
              <Image className="hro" src="/Images/hero-img.png" alt="hero-img" width={500} height={800}  priority />
              <Image className="brick" src="/Images/brick-3.png" alt="brick-3" width={500} height={400}  priority />
             <div className="gd-cat one animated">
-              <Image src="/Images/gloves.svg" alt="gloves.svg" width={80} height={80}  priority />
-              <h6>Yard Clearance</h6>
+              <Image src="/Images/choose1.svg" alt="choose1.svg" width={40} height={40}  priority />
+              <h6>Professional Team</h6>
+              <p>Dedicated people who care about the details.</p>
             </div>
             <div className="gd-cat two animated">
-              <Image src="/Images/flower-tub.svg" alt="flower-tub.svg" width={80} height={80}  priority />
-              <h6>Weed Removal</h6>
+              <Image src="/Images/choose2.svg" alt="choose2.svg" width={40} height={40}  priority />
+              <h6>Reliable Service</h6>
+              <p>Flexible cleaning schedules to suit your needs.</p>
             </div>
             <div className="gd-cat three animated">
-              <Image src="/Images/water-pot.svg" alt="water-pot.svg" width={80} height={80}  priority />
-              <h6>Eco Disposal</h6>
+              <Image src="/Images/choose3.svg" alt="choose3.svg" width={40} height={40}  priority />
+              <h6>Quality Results</h6>
+              <p>High standards across every cleaning task.</p>
             </div>
             <div className="gd-cat four animated">
-              <Image src="/Images/tools-1.svg" alt="tools-1.svg" width={80} height={80}  priority />
-              <h6>Leaf Removal</h6>
+              <Image src="/Images/choose4.svg" alt="choose4.svg" width={40} height={40}  priority />
+              <h6>Tailored Solutions</h6>
+              <p>Services designed around your property and requirements.</p>
             </div>
           </div>
         </div>
@@ -402,8 +396,8 @@ function Homepage() {
     <section className="WeWorkSection">
       <div className="WeWorkData">
         <div className="WeWorkHeading">
-          <SpanHead Extraclass="white" Text="HOW We Work"/>
-          <h2>Our Cleaning Workflow</h2>
+          <SpanHead Extraclass="white" Text="How It Works"/>
+          <h2>A Simple Way to Enjoy a Cleaner Space.</h2>
         </div>
         <div className="WeWorkItems">
           <div className="WorkProposalDiv">
@@ -413,8 +407,8 @@ function Homepage() {
                 <p>01</p>
               </div>
             </div>
-            <h3>Consultation</h3>
-            <p>We inspect your garden to understand the cleanup scope.</p>
+            <h3>Choose Your Service</h3>
+            <p>Tell us whether you need domestic, commercial or garden cleaning.</p>
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
@@ -423,8 +417,8 @@ function Homepage() {
                 <p>02</p>
               </div>
             </div>
-            <h3>Design & Proposal</h3>
-            <p>Receive a clear, transparent price with zero hidden fees.</p>
+            <h3>Request Your Free Quote</h3>
+            <p>Share your requirements and receive a tailored quotation.</p>
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
@@ -433,8 +427,8 @@ function Homepage() {
                 <p>03</p>
               </div>
             </div>
-            <h3>Planting & Installation</h3>
-            <p>Our team clears weeds, leaves, and overgrown bushes fast.</p>
+            <h3>Schedule Your Cleaning</h3>
+            <p>Choose a convenient date and time.</p>
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
@@ -443,8 +437,8 @@ function Homepage() {
                 <p>04</p>
               </div>
             </div>
-            <h3>Final Inspection</h3>
-            <p>We remove all green waste and ensure your satisfaction.</p>
+            <h3>Enjoy the Shine</h3>
+            <p>Sit back and enjoy a fresh, clean and welcoming space.</p>
           </div>
         </div>
       </div>
@@ -456,7 +450,8 @@ function Homepage() {
           <div className="ServicesHeading">
             <div className="Lrtd">
               <SpanHead Text="OUR SERVICES"/>
-              <h2>Complete Garden Cleanup</h2>
+              <h2>Complete Cleaning Solutions for Every Space.</h2>
+              <p>From your home to your workplace and garden, we provide dependable cleaning services designed around your needs.</p>
             </div>
             <MainBTN Text="Request a Callback" herfs="#Contact" variant="dark"/>
           </div>
@@ -475,33 +470,36 @@ function Homepage() {
         <Container fluid className="container-xl">
           <div className="CallAwayData">
 
-            <div className="AwayHeading">
-              <h2><span>Your Spotless Garden</span> Is Just One Call Away...</h2>
-              <p>Fast, hassle-free garden cleaning and maintenance</p>
+            <div className="leftcallaway">
+              <Image src="/Images/index-img-2.jpg" alt="Hands Wash" width={559} height={488} priority />
+            </div>
+            <div className="Rightcallaway">
+              <h2>Natural <span>Cleaning</span> Products</h2>
+              <p>We feel good about cleaning with our self-formulated, natural products that are better for the environment</p>
+              <div className="CallawayItems">
+                <div className="CallAwayCard">
+                  <span><Image src="/Images/fa-solid--hands-wash.svg" alt="Hands Wash" width={24} height={24} priority /></span>
+                  <div className="CallAwayCardText">
+                    <h4>100% Safe & Organic</h4>
+                    <p>We combine high concentrates of pure organic essential oils with quality plant-derived ingredients.</p>
+                  </div>
+                </div>
+                <div className="CallAwayCard">
+                  <span><Image src="/Images/fa-solid--hands-wash.svg" alt="Hands Wash" width={24} height={24} priority /></span>
+                  <div className="CallAwayCardText">
+                    <h4>We Care About The Earth</h4>
+                    <p>All of our packaging, bottles, cleaning equipment, even our uniforms come from recycled, fairtrade or low impact origins.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="s">
+                <MainBTN Text="Make a Call" herfs="tel:+447990269225" variant="dark" />
+
+              </div>
+              
             </div>
 
-            <div className="AwayCardDiv">
-              <div className="AwayCard">
-                <FaClock size={48} />
-                <h2>On-Time & Fast Cleanup</h2>
-                <p>Our trained crew arrives right on schedule with commercial tools to clear your yard quickly and safely.</p>
-              </div>
-              <div className="AwayCard">
-                <BiWorld size={48} />
-                <h2>Local Area Coverage</h2>
-                <p>Serving residential homes, villas, and commercial properties across your neighborhood with eco-friendly waste disposal.</p>
-              </div>
-              <div className="AwayCard">
-                <SlCalender size={48} />
-                <h2>Flexible Booking & Instant Quotes</h2>
-                <p>Send us photos of your garden on WhatsApp for a free estimate and pick a cleanup date that suits you.</p>
-              </div>
-            </div>
             
-            <div className="AwayBtnDiv">
-              <Link className="Whatsapp" target="_blank" href="https://wa.me/+447990269225"><FaWhatsapp size={24} /> Chat on WhatsApp</Link>
-              <MainBTN Text="Make a Call" herfs="tel:+447990269225" variant="dark" />
-            </div>
           </div>
         </Container>
     </section>
@@ -629,7 +627,7 @@ function Homepage() {
             <Row>
               <Col md={12}>
               <div className="FrmBtnDiv">
-                <MainBTN Text="Submit Message" herfs="#" variant="dark" />
+                <MainBTN Text="Request My Free Quote" herfs="#" variant="dark" />
               </div>
                 
               </Col>
@@ -637,6 +635,19 @@ function Homepage() {
           </Form>
         </div>
 
+      </div>
+    </section>
+
+    <section className="ObsulateSection">
+      <div className="ObsulateData">
+        <h2>Get your first <span>cleaning</span> <br /> <span>absolutely</span> for free.</h2>
+        <div className="s">
+          <MainBTN Text="Book a Free Demo" herfs="tel:+447990269225"  />
+          <div className="d">
+            <p>Need Help</p>
+            <Link href="tel:+447990269225">+447990269225</Link>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -648,7 +659,7 @@ function Homepage() {
           <div>
             <VideoButton />
           </div>
-          <h2>Your Yard. Our Care. Spotless Results.</h2>
+          <h2>How to make <span> steps to get</span>  <br /> a Best <span>Cleaning </span>Service</h2>
           <p>From overgrown yards and fallen leaves to stubborn weeds and heavy green waste, we handle the mess. Our experienced crew restores, trims, and refreshes your outdoor space so you can enjoy a clean garden again. </p>
           <MainBTN Text="Get a Free Quote" herfs="tel:+447990269225" />
         </div>
@@ -704,7 +715,7 @@ export function ServicesCard({ href, title, description, image, number }) {
 export function SpanHead({Text , Extraclass}) {
   return <div className="SpanHeading">
     <h6 className={`HeroSpan ${Extraclass || ""}`}>
-    <Image className="leaf-icon" src="/Images/btnleaf.svg" alt="btnleaf" width={24} height={24}  priority />
+    <Image className="leaf-icon" src="/Images/streamline-freehand--cleaning-man.svg" alt="streamline-freehand--cleaning-man" width={24} height={24}  priority />
     {Text}</h6>
   </div>;
 }

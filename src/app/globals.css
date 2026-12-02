@@ -4,9 +4,9 @@
   --foreground: #171717;
   --FtBGG: #334b3d;
   --headerbg:#f5f8f2;
-  --primaryfonts: var(--font-plus-jakarta-sans), sans-serif;
-  --secondaryfonts: var(--font-fraunces), serif;
-  --primary-color:#161616;
+  --primaryfonts: var(--font-manrope), sans-serif;
+  --secondaryfonts: var(--font-dm-sans), serif;
+  --primary-color:#202723;
   --grnbg:#F4FBF7;
   --lightgrn:#DEF3EA;
   --green-color:#24A77E;
@@ -96,7 +96,7 @@ a {
   letter-spacing: 1.8px;
   font-weight: 600;
   font-size: 14px;
-  color: var(--foreground);
+  color: #202A25;
   font-family: var(--primaryfonts);
 }
 .SpanHeading .HeroSpan.white{
@@ -106,7 +106,7 @@ a {
   filter: brightness(0) invert(1);
 }
 .SpanHeading .HeroSpan.black{
-  color: var(--foreground);
+  color: #202A25;
 }
 .SpanHeading .HeroSpan.black .leaf-icon {
   filter: brightness(0);
@@ -122,8 +122,8 @@ a {
   font-weight: 500;
   text-transform: capitalize;
   line-height: normal;
-  background-color: var(--wdtPrimaryColor);
-  color: var(--dark-blue-color);
+  background-color: var(--blue-color);
+  color: var(--wdtAccentTxtColor);
   border: 1px solid transparent;
   display: inline-flex;
   align-items: stretch;
@@ -183,13 +183,12 @@ a {
 }
 
 .HeroBtn.DarkBtn a {
-  background-color: var(--primary-color);
+  background-color: var(--dark-blue-color);
   color: var(--wdtAccentTxtColor);
 }
 
 .HeroBtn.DarkBtn a:hover {
-  background-color: var(--log-green-color);
-  color: var(--primary-color);
+  background-color: var(--blue-color);
 }
 
 
@@ -232,6 +231,48 @@ a {
     color-scheme: dark;
   }
 }
+
+@keyframes glitter {
+     0% {
+         -webkit-transform: scale(0.3) rotate(0deg);
+         transform: scale(0.3) rotate(0deg);
+         opacity: 0;
+     }
+     25% {
+         -webkit-transform: scale(1) rotate(360deg);
+         transform: scale(1) rotate(360deg);
+         opacity: 1;
+     }
+     50% {
+         -webkit-transform: scale(0.3) rotate(720deg);
+         transform: scale(0.3) rotate(720deg);
+         opacity: 0;
+     }
+     100% {
+         -webkit-transform: scale(0.3) rotate(0deg);
+         transform: scale(0.3) rotate(0deg);
+         opacity: 0;
+     }
+ }
+ 
+ @-moz-keyframes glitter {
+     0% {
+         -moz-transform: scale(0.3) rotate(0deg);
+         opacity: 0;
+     }
+     25% {
+         -moz-transform: scale(1) rotate(360deg);
+         opacity: 1;
+     }
+     50% {
+         -moz-transform: scale(0.3) rotate(720deg);
+         opacity: 0;
+     }
+     100% {
+         -moz-transform: scale(0.3) rotate(0deg);
+         opacity: 0;
+     }
+ }
 
 
 

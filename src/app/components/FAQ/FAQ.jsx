@@ -192,7 +192,7 @@ const FAQ = () => {
         <div className="faq-bottom-cta">
           <div>
             <span>NEED MORE INFORMATION?</span>
-            <h3>Let's Talk About Your Garden!</h3>
+            <h3>Let&apos;s Talk About Your Garden!</h3>
             <p>
               Have more questions? Our team is happy to help.
             </p>

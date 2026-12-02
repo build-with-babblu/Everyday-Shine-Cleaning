@@ -75,6 +75,7 @@ function Header() {
 
           <Navbar.Brand as={Link} href="/" className="NavLogoDiv">
             <Image src="/Images/MainLogo.png" alt="MainLogo" width={150} height={120} />
+            <div className="shine"></div>
           </Navbar.Brand>
           
 

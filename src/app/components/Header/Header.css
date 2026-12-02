@@ -123,13 +123,30 @@
     display: flex;
     align-items: center;
     margin:0;
+    position: relative;
 }
 .main-header .NavLogoDiv img{
     display: block;
     width: 180px;
     height: auto;
 }
-
+.main-header .NavLogoDiv .shine {
+    display: block;
+    position: absolute;
+    background-image: url(/Images/glitter.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    z-index: 2;
+    top: -10px;
+    left: 18px;
+    opacity: 0;
+    width: 130px;
+    height: 130px;
+    text-indent: -9999px;
+    background-position: center center;
+    overflow: hidden;
+    animation: 6s linear 0s infinite normal none running glitter;
+}
 .nav-menu{
     gap:35px;
 }

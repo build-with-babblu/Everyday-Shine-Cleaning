@@ -11,30 +11,30 @@ const teamData = [
   {
     id: 1,
     name: "James Anderson",
-    role: "Garden Care Specialist",
-    image: "/Images/team-img-1.jpg",
-    description: "Expert in garden maintenance, trimming and outdoor care.",
+    role: "Domestic Cleaning Specialist",
+    image: "/Images/Team1.jpg",
+    description: "Keeps homes fresh, spotless and welcoming with careful attention to every corner. Dedicated to making everyday living cleaner and more comfortable.",
   },
   {
     id: 2,
     name: "Olivia Martin",
-    role: "Landscape Designer",
-    image: "/Images/team-img-2.jpg",
-    description: "Creates beautiful and sustainable outdoor spaces.",
+    role: "Commercial Cleaning Specialist",
+    image: "/Images/Team2.jpg",
+    description: "Maintains clean, hygienic and organised workplaces with professional care. Ensures every business space looks welcoming and ready for the day.",
   },
   {
     id: 3,
     name: "Daniel Wilson",
-    role: "Lawn Maintenance Expert",
-    image: "/Images/team-img-3.jpg",
-    description: "Specializes in lawn care, mowing and healthy green lawns.",
+    role: "Cleaning Team Supervisor",
+    image: "/Images/Team3.jpg",
+    description: "Oversees cleaning operations to ensure consistent quality and excellent results. Makes sure every task meets our standards of care and cleanliness.",
   },
   {
     id: 4,
     name: "Sophia Taylor",
-    role: "Plant Care Expert",
-    image: "/Images/team-img-4.jpg",
-    description: "Passionate about plants, flowers and garden health.",
+    role: "Cleaning Technician",
+    image: "/Images/Team4.jpg",
+    description: "Specialises in deep cleaning, carpet care and removing stubborn dirt. Uses the right techniques to restore freshness to every surface.",
   },
 ];
 
@@ -66,9 +66,9 @@ export default function Team() {
       <Container fluid className="container-xl">
         <div className="TeamSecData">
             <div className="TeamHeading">
-                <SpanHead Text="OUR EXPERTS"/>
-                <h2>Meet The People Behind <br /> Your <span>Green Garden</span></h2>
-                <p> Our passionate team of garden experts is dedicated to keeping your outdoor spaces fresh, beautiful and healthy. </p>
+                <SpanHead Text="MEET OUR PROFESSIONALS"/>
+                <h2>Meet The People Behind <br /><span>Every Shine</span></h2>
+                <p>Behind every spotless space is a dedicated team that cares about the details. Our cleaning professionals work with care, commitment and attention to detail to make your home and workplace feel fresh, clean and welcoming.</p>
             </div>
             <div className="TeamItems">
                 {teamData.map((member) => (

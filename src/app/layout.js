@@ -1,4 +1,4 @@
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Sans, Manrope } from "next/font/google";
 import "./globals.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Header from "./components/Header/Header";
@@ -6,13 +6,13 @@ import Footer from "./components/Footer/Footer";
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import CustomCursor from "./components/CustomCursor/CustomCursor";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
-  variable: "--font-plus-jakarta-sans",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
 });
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
 });
 
@@ -59,7 +59,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${plusJakartaSans.variable} ${fraunces.variable}`}
+      className={`${manrope.variable} ${dmSans.variable}`}
     >
       <body>
         <SpeedInsights/>
