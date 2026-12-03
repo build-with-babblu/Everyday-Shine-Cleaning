@@ -9,20 +9,21 @@ import Image from "next/image";
 function Header() {
 
   const keywords = [
-    "Garden Clearance & Cleanup",
-    "Seasonal Leaf & Debris Removal",
-    "Overgrown Yard Restoration",
-    "Hedge & Bush Trimming",
-    "Weed Removal & Mulching",
-    "Green Waste Disposal",
-    "Lawn Mowing & Edging",
+    "House & Domestic Cleaning",
+    "Regular Weekly & Bi-Weekly Cleans",
+    "Deep & Spring Cleaning",
+    "End of Tenancy Cleaning",
+    "Carpet & Upholstery Cleaning",
+    "After-Builders & Post-Renovation Cleans",
+    "Office & Commercial Cleaning",
     "Patio & Driveway Pressure Washing",
-    "Eco-Friendly Garden Care",
-    "100% Organic Waste Recycling",
-    "Residential & Commercial Maintenance ",
-    "Insured & Reliable Team",
-    "Same-Day Yard Cleanup",
-    "Free On-Site Quotes",
+    "Oven & Appliance Deep Cleaning",
+    "Window & Exterior Cleaning",
+    "One-Off & Urgent Blitz Cleans",
+    "Eco-Friendly & Non-Toxic Products",
+    "100% Fully Insured & DBS-Checked Team",
+    "Free Quick & Instant Quotes",
+    "Same-Day Urgent Bookings",
     "Others"
   ];
 
@@ -97,15 +98,15 @@ function Header() {
               <Nav className="mx-auto nav-menu">
                 <Nav.Link href="/">Home</Nav.Link>
                 <Nav.Link href="/#About">About</Nav.Link>
-                <Nav.Link href="/#Services">Services</Nav.Link>
-                {/* <NavDropdown title="Services" id="services-dropdown" className="services-dropdown">
-                  <NavDropdown.Item href="/#Services">Vertical Farming Solutions</NavDropdown.Item>
-                  <NavDropdown.Item href="/#Services">Seasonal Gardening</NavDropdown.Item>
-                  <NavDropdown.Item href="/#Services">Smart Gardening</NavDropdown.Item>
-                  <NavDropdown.Item href="/#Services">Commercial Gardening</NavDropdown.Item>
-                  <NavDropdown.Item href="/#Services">Large-Scale Gardening</NavDropdown.Item>
-                  <NavDropdown.Item href="/#Services">Garden Installation</NavDropdown.Item>
-                </NavDropdown> */}
+                {/* <Nav.Link href="/#Services">Services</Nav.Link> */}
+                <NavDropdown title="Services" id="services-dropdown" className="services-dropdown">
+                  <NavDropdown.Item href="/domasticcleaning">Domestic Cleaning</NavDropdown.Item>
+                  <NavDropdown.Item href="/commercialcleaning">Commercial Cleaning</NavDropdown.Item>
+                  <NavDropdown.Item href="/deepcleaning">Deep Cleaning</NavDropdown.Item>
+                  <NavDropdown.Item href="/endoftenancycleaning">End of Tenancy Cleaning</NavDropdown.Item>
+                  <NavDropdown.Item href="/officecleaning">Office Cleaning</NavDropdown.Item>
+                  <NavDropdown.Item href="/gardencleaning">Garden Cleaning</NavDropdown.Item>
+                </NavDropdown>
                 <Nav.Link href="/#Team">Teams</Nav.Link>
                 <Nav.Link href="/#Contact">Contact</Nav.Link>
               </Nav>

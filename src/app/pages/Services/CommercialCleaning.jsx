@@ -14,7 +14,7 @@ const servicesItems = [
     number: "01",
     title: "Reception and common area cleaning.",
     description: "Keep your home fresh, comfortable and beautifully clean.",
-    image: "/Images/Service-11.jpg",
+    image: "/Images/Reception.png",
   },
   
   {
@@ -23,7 +23,7 @@ const servicesItems = [
     number: "02",
     title: "Floor cleaning.",
     description: "Professional cleaning solutions for business premises.",
-    image: "/Images/Service-12.jpg",
+    image: "/Images/Professional.png",
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ const servicesItems = [
     number: "03",
     title: "Surface dusting.",
     description: "A detailed clean for those hard-to-reach areas.",
-    image: "/Images/Service-13.jpg",
+    image: "/Images/Surface.png",
   },
   {
     id: 4,
@@ -39,7 +39,7 @@ const servicesItems = [
     number: "04",
     title: "Washroom cleaning.",
     description: "Leave your property spotless and move-out ready.",
-    image: "/Images/Service-14.jpg",
+    image: "/Images/Washroom.png",
   },
   {
     id: 5,
