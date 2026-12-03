@@ -931,7 +931,7 @@ div[class^="bubble-"] {
 .WeWorkSection{
     padding: 100px 0px;
     position: relative;
-    background-color: var(--afterbg);
+    background-color: #004a94;
     &::after{
         position: absolute;
         content: "";
@@ -1027,6 +1027,7 @@ div[class^="bubble-"] {
    width: 100%;
    height: auto;
    object-fit: cover;
+   max-height: 114px;
 }
 .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv .PropPic .NumbDiv{
     position: absolute;
@@ -1099,7 +1100,7 @@ div[class^="bubble-"] {
         -webkit-mask-position: bottom center;
         transform: rotate(0deg);
         --e-transform-flipY: -1;
-        background-color: var(--afterbg);
+        background-color: #004a94;
         z-index: 3;
         transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
   }

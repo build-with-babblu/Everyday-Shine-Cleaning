@@ -405,7 +405,7 @@ function Homepage() {
         <div className="WeWorkItems">
           <div className="WorkProposalDiv">
             <div className="PropPic">
-              <Image src="/Images/prop1.jpg" alt="prop1" width={100} height={100}  priority />
+              <Image src="/Images/work1.png" alt="work1" width={100} height={100}  priority />
               <div className="NumbDiv">
                 <p>01</p>
               </div>
@@ -415,7 +415,7 @@ function Homepage() {
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
-              <Image src="/Images/prop2.jpg" alt="prop1" width={100} height={100}  priority />
+              <Image src="/Images/work2.jpg" alt="work2" width={100} height={100}  priority />
               <div className="NumbDiv">
                 <p>02</p>
               </div>
@@ -425,7 +425,7 @@ function Homepage() {
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
-              <Image src="/Images/prop3.jpg" alt="prop1" width={100} height={100}  priority />
+              <Image src="/Images/work3.jpg" alt="work3" width={100} height={100}  priority />
               <div className="NumbDiv">
                 <p>03</p>
               </div>
@@ -435,7 +435,7 @@ function Homepage() {
           </div>
           <div className="WorkProposalDiv">
             <div className="PropPic">
-              <Image src="/Images/prop4.jpg" alt="prop1" width={100} height={100}  priority />
+              <Image src="/Images/work41.jpg" alt="work41" width={100} height={100}  priority />
               <div className="NumbDiv">
                 <p>04</p>
               </div>
