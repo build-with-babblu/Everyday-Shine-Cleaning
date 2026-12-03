@@ -499,10 +499,13 @@ div[class^="bubble-"] {
     border-radius: 25px;
 }
 .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv h5{
-    font-size: 45px;
+    font-size: 40px;
     font-weight: 600;
     line-height: 52px;
     color: var(--dark-blue-color);
+}
+.AboutUsSec .AboutUsData .RytAbutDiv .Expdiv h5 span{
+    font-size: 32px;
 }
 .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv p{
     font-size: 16px;
@@ -595,6 +598,22 @@ div[class^="bubble-"] {
     background: var(--grnbg);
     padding: 80px 0 0;
     position: relative;
+    &::before{
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 30px;
+        bottom: 0;
+        left: 0;
+        -webkit-mask-image: url(/Images/mask.svg);
+        -webkit-mask-size: cover;
+        -webkit-mask-position: bottom center;
+        transform: rotate(180deg);
+        --e-transform-flipY: -1;
+        background-color: var(--lightgrn);
+        z-index: 3;
+        transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s);
+  }
 }
 .HeroSection img.BrickHero1{
     position: absolute;
@@ -829,7 +848,7 @@ div[class^="bubble-"] {
 
 /* ExpertSection Started  */
 
-.ExpertSection{
+/* .ExpertSection{
     padding: 100px 0;
     background: url(/Images/body-bg-1.webp) no-repeat;
     background-attachment: fixed;
@@ -903,14 +922,14 @@ div[class^="bubble-"] {
     flex-grow: 2;
     padding: 0 5%;
     position: relative;
-}
+} */
 
 /* ExpertSection Ended */
 
 /* WeWorkSection Started  */
 
 .WeWorkSection{
-    padding: 150px 0px;
+    padding: 100px 0px;
     position: relative;
     background-color: var(--afterbg);
     &::after{
@@ -1097,7 +1116,7 @@ div[class^="bubble-"] {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 28px;
 }
 .OurServicesSec .ServicesData .Lrtd h2{
     font-size: 52px;
@@ -1125,7 +1144,7 @@ div[class^="bubble-"] {
 .OurServicesSec .ServicesData .ServicesCardData .ServicesCard{
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 20px;
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.5);
     &:hover .ServsPic img{
         transform: scale(1.1);

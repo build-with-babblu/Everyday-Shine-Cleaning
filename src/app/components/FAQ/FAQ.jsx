@@ -3,84 +3,81 @@
 
 import React, { useState } from "react";
 import { Container, Row, Col, Accordion } from "react-bootstrap";
-import {
-  FaLeaf,
-  FaPlus,
-  FaMinus,
-  FaArrowRight
-} from "react-icons/fa";
+import { FaLeaf, FaPlus, FaMinus } from "react-icons/fa";
+import Image from "next/image";
+import { MainBTN, SpanHead } from "@/app/pages/HomePage/Homepage";
 
 import "./FAQ.css";
-import Image from "next/image";
-import { MainBTN } from "@/app/pages/HomePage/Homepage";
 
+// Left FAQ content
 const leftFaqs = [
   {
     id: "L1",
-    question: "How often should I clean my garden?",
+    question: "What domestic cleaning services do you offer?",
     answer:
-      "Garden cleaning frequency depends on your outdoor space, weather and seasonal requirements. Regular maintenance can help keep your garden tidy and attractive."
+      "We can help with everyday home cleaning requirements, including dusting, vacuuming, mopping floors, kitchen cleaning, bathroom cleaning and general tidying. Contact us to discuss your home and cleaning needs.",
   },
   {
     id: "L2",
-    question: "Do you remove weeds and unwanted plants?",
+    question: "Do you provide one-off deep cleaning?",
     answer:
-      "Weed removal can be discussed as part of your garden cleaning requirements. Contact our team to confirm the available services."
+      "Yes, you can enquire about a one-off deep cleaning service. Share the size of your property and the areas that need attention so we can discuss a suitable cleaning plan.",
   },
   {
     id: "L3",
-    question: "Do you provide garden waste removal?",
+    question: "Can I book regular domestic cleaning?",
     answer:
-      "Please let us know if you need garden waste cleared. Our team can discuss the available waste removal arrangements for your job."
+      "You can contact us to discuss a regular cleaning schedule for your home. We can talk through your preferred days, frequency and cleaning requirements.",
   },
   {
     id: "L4",
-    question: "Can I book a one-time garden cleanup?",
+    question: "Do you bring your own cleaning products?",
     answer:
-      "You can enquire about a one-time garden cleanup. Share your garden size and requirements so we can discuss a suitable service."
+      "Please mention your cleaning product preferences when requesting a quote. Our team can discuss product and equipment arrangements before your booking.",
   },
   {
     id: "L5",
-    question: "Do you offer seasonal garden cleaning?",
+    question: "Do you offer end of tenancy cleaning?",
     answer:
-      "You can contact us for garden cleaning requirements throughout the year, including seasonal tidy-ups."
-  }
+      "Get in touch to discuss your end of tenancy cleaning requirements. Let us know the property size and any specific cleaning expectations for your move-out.",
+  },
 ];
 
+// Right FAQ content
 const rightFaqs = [
   {
     id: "R1",
-    question: "Do you provide lawn maintenance services?",
+    question: "What commercial cleaning services do you provide?",
     answer:
-      "We can discuss lawn maintenance requirements such as grass cutting and general lawn care. Contact us to confirm the services available."
+      "We can discuss cleaning requirements for offices, workplaces, commercial premises and other business spaces. Contact us to explain your property type and cleaning needs.",
   },
   {
     id: "R2",
     question: "Which areas do you cover?",
     answer:
-      "EverydayShine Group Ltd is based in Ilford, England. Contact us with your postcode to check whether your location is within our service area."
+      "EverydayShine Group Ltd is based in Ilford, England. Send us your postcode to check whether your home or business is within our service area.",
   },
   {
     id: "R3",
-    question: "How can I get a free garden quote?",
+    question: "How can I get a free cleaning quote?",
     answer:
-      "Contact our team with details about your garden, the work required and your location. We can discuss your requirements and provide a suitable quotation."
+      "Simply contact our team with your postcode, property size, cleaning type and preferred schedule. We will discuss your requirements and provide a suitable quotation.",
   },
   {
     id: "R4",
-    question: "Can I arrange regular garden maintenance?",
+    question: "Can I arrange a regular cleaning schedule?",
     answer:
-      "Get in touch to discuss your preferred maintenance schedule and the services you need. We can confirm the available arrangements."
+      "Yes, you can enquire about recurring cleaning arrangements for your home or workplace. Contact us to discuss your preferred cleaning frequency and availability.",
   },
   {
     id: "R5",
-    question: "How do I book your garden cleaning service?",
+    question: "How do I book a cleaning service?",
     answer:
-      "Simply visit our contact page and send us your requirements. Our team can help you with the next steps."
-  }
+      "Booking is simple. Get in touch through our contact form, phone or WhatsApp and tell us what you need cleaned. Our team will help you with the next steps.",
+  },
 ];
 
-// Reusable Dynamic Accordion
+// Reusable FAQ Accordion
 const FAQList = ({ data }) => {
   const [activeKey, setActiveKey] = useState(null);
 
@@ -88,7 +85,7 @@ const FAQList = ({ data }) => {
     <Accordion
       activeKey={activeKey}
       onSelect={(key) => setActiveKey(key)}
-      className="garden-faq-accordion"
+      className="cleaning-faq-accordion"
     >
       {data.map((item, index) => (
         <Accordion.Item
@@ -120,87 +117,95 @@ const FAQList = ({ data }) => {
 
 const FAQ = () => {
   return (
-    <section className="garden-faq-section">
-      <Container>
-
+    <section className="CleaningFAQ">
+      <Container fluid className="container-xl">
+        <div className="FAQHeading">
+          <SpanHead Text="FAQ"/>
+          <h2>How Can <span>We Help You ?</span></h2>
+          <p>We understand that you have questions, and we welcome them. Below is the collection of queries which comes frequently from our clients.</p>
+        </div>
         <Row className="g-4 align-items-start">
-
           {/* LEFT COLUMN */}
           <Col lg={6}>
-
             <div className="faq-intro">
-              <span className="faq-label">
-                <FaLeaf /> GARDEN CARE
-              </span>
+              <SpanHead Text="DOMESTIC CLEANING"/>
 
               <h2>
-                Everything Your Garden Needs
+                Everything <span>You Need to </span>Know About Our <span>Cleaning Services</span>
               </h2>
 
               <p>
-                Discover how our garden cleaning and maintenance
-                services help keep your outdoor spaces fresh,
-                tidy and beautiful.
+                Find answers to common questions about our domestic
+                cleaning services. We are here to help make your home
+                cleaner, fresher and more comfortable.
               </p>
             </div>
 
             <div className="faq-image-wrap">
-              <Image src="/Images/faq1.jpg" alt="faq1" width={400} height={400} />
+              <Image
+                src="/Images/faq1.jpg"
+                alt="Professional cleaner carrying out domestic home cleaning"
+                width={700}
+                height={400}
+              />
             </div>
 
             <div className="faq-list-left">
               <FAQList data={leftFaqs} />
             </div>
-
           </Col>
 
           {/* RIGHT COLUMN */}
           <Col lg={6}>
-
             <div className="faq-list-right">
               <FAQList data={rightFaqs} />
             </div>
 
             <div className="faq-feature">
-
-              <span className="faq-label">
-                <FaLeaf /> GREEN SPACES
-              </span>
+              <SpanHead Text="COMMERCIAL CLEANING"/>
 
               <h2>
-                A Greener Space, A Happier Place
+                A Cleaner <span>Workplace</span>, A Better <span>Environment</span>
               </h2>
 
               <p>
-                We believe every garden deserves care and
-                attention. Let EverydayShine Group Ltd help
-                you enjoy a cleaner and greener outdoor space.
+                A clean workplace makes a positive difference.
+                EverydayShine Group Ltd is here to discuss cleaning
+                solutions for offices, workplaces and commercial spaces.
               </p>
-
             </div>
 
             <div className="faq-image-wrap">
-                <Image src="/Images/faq2.jpg" alt="faq2" width={400} height={400} />
-              
+              <Image
+                src="/Images/faq2.jpg"
+                alt="Professional cleaning team maintaining a clean workplace"
+                width={700}
+                height={400}
+                sizes="(max-width: 991px) 100vw, 50vw"
+              />
             </div>
-
           </Col>
-
         </Row>
 
         {/* BOTTOM CTA */}
         <div className="faq-bottom-cta">
-          <div>
+          <div className="sd">
             <span>NEED MORE INFORMATION?</span>
-            <h3>Let&apos;s Talk About Your Garden!</h3>
+
+            <h3>
+              Let&apos;s Make Your Space Shine!
+            </h3>
+
             <p>
-              Have more questions? Our team is happy to help.
+              Have questions about our cleaning services?
+              Get in touch with our friendly team today.
             </p>
           </div>
 
-          <MainBTN Text="Contact Us" herfs="#" />
-
-          
+          <MainBTN
+            Text="Contact Us"
+            herfs="/contact-us"
+          />
         </div>
 
       </Container>

@@ -1,6 +1,6 @@
 .DomasticCleaningSec{
     padding: 100px 0;
-    background: url('/images/Domestic-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Domestic-Cleaning.jpg') no-repeat center center;
     background-size: cover;
     min-height: 100vh;
     position: relative;
@@ -19,23 +19,23 @@
     }
 }
 .Commercial-Cleaning{
-    background: url('/images/Commercial-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Commercial-Cleaning.jpg') no-repeat center center;
     background-size: cover;
 }
 .Deep-Cleaning{
-    background: url('/images/Deep-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Deep-Cleaning.jpg') no-repeat center center;
     background-size: cover;
 }
 .Tenancy-Cleaning{
-    background: url('/images/Tenancy-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Tenancy-Cleaning.jpg') no-repeat center center;
     background-size: cover;
 }
 .Office-Cleaning{
-    background: url('/images/Office-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Office-Cleaning.jpg') no-repeat center center;
     background-size: cover;
 }
 .Garden-Cleaning{
-    background: url('/images/Garden-Cleaning.jpg') no-repeat center center;
+    background: url('/Images/Garden-Cleaning.jpg') no-repeat center center;
     background-size: cover;
 }
 .DomasticCleaningSec .DomasticHeading{

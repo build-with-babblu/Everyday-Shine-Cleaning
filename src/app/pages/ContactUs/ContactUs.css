@@ -141,12 +141,13 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 600;
     color: var(--dark-blue-color);
 }
 .ContactTouchSec .ContactTouchSecData .ContactTopDiv .ContItems .Contcard p a{
     color: var(--blue-color);
+    font-size: 14px;
 }
 .ContactTouchSec .ContactTouchSecData .ContactBottomDiv{
     display: flex;

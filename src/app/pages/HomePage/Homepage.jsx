@@ -291,7 +291,7 @@ function Homepage() {
             </div>
           </div>
           <div className="HeroRight">
-             <Image className="hro" src="/Images/hero-img.png" alt="hero-img" width={500} height={800}  priority />
+             <Image className="hro" src="/Images/hero-imgee.png" alt="hero-imgee" width={500} height={800}  priority />
              <Image className="brick" src="/Images/brick-3.png" alt="brick-3" width={500} height={400}  priority />
             <div className="gd-cat one animated">
               <FaUsers size={35} />
@@ -360,7 +360,7 @@ function Homepage() {
 
     </div>
 
-    <section className="ExpertSection">
+    {/* <section className="ExpertSection">
       <Container fluid className="container-xl">
         <div className="ExpertData">
           <div className="TopExpertHeading">
@@ -379,7 +379,7 @@ function Homepage() {
               </div>
             </div>
             <div className="center-container">
-              <Image src="/Images/hotspot-img.webp" alt="hotspot-img.webp" width={600} height={600}  priority />
+              <Image src="/Images/hotspot-img.png" alt="hotspot-img.webp" width={600} height={600}  priority />
             </div>
             <div className="right-container">
               <div className="BoxItem">
@@ -394,7 +394,7 @@ function Homepage() {
           </div>
         </div>
       </Container>
-    </section>
+    </section> */}
 
     <section className="WeWorkSection">
       <div className="WeWorkData">

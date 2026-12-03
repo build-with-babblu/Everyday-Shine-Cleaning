@@ -27,7 +27,7 @@ function Footer() {
               <h6>GROUP LTD</h6>
               <p>Reliable · Professional · Exceptional Results</p>
             </div>
-            <span>Get A Free Quote</span>
+            <span>UK Cleaning Specialists</span>
           </div>
 
           <div className="MidFTR">
@@ -49,10 +49,10 @@ function Footer() {
               <div className="SerbLinkItem">
                 <h6>Quick Links</h6>
                 <ul>
-                  <li><Link href="#">Home</Link></li>
-                  <li><Link href="#">About Us</Link></li>
-                  <li><Link href="#">Our Services</Link></li>
-                  <li><Link href="#">Our Team</Link></li>
+                  <li><Link href="/">Home</Link></li>
+                  <li><Link href="/#About">About Us</Link></li>
+                  <li><Link href="/#Services">Our Services</Link></li>
+                  <li><Link href="/#Team">Our Team</Link></li>
                   <li><Link href="/contact-us">Contact</Link></li>
                 </ul>
               </div>

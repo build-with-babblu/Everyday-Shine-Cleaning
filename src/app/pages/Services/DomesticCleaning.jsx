@@ -16,7 +16,7 @@ const servicesItems = [
     number: "01",
     title: "Living room cleaning.",
     description: "Keep your home fresh, comfortable and beautifully clean.",
-    image: "/Images/Service-11.jpg",
+    image: "/Images/LivingRoomCleaning.jpg",
   },
   
   {
@@ -25,7 +25,7 @@ const servicesItems = [
     number: "02",
     title: "Kitchen surface cleaning.",
     description: "Professional cleaning solutions for business premises.",
-    image: "/Images/Service-12.jpg",
+    image: "/Images/KitchenSurfaceCleaning.jpg",
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const servicesItems = [
     number: "03",
     title: "Bathroom cleaning.",
     description: "A detailed clean for those hard-to-reach areas.",
-    image: "/Images/Service-13.jpg",
+    image: "/Images/BathroomCleaning.jpg",
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ const servicesItems = [
     number: "04",
     title: "Bedroom dusting and tidying.",
     description: "Leave your property spotless and move-out ready.",
-    image: "/Images/Service-14.jpg",
+    image: "/Images/BedroomDusting.jpg",
   },
   {
     id: 5,
@@ -49,7 +49,7 @@ const servicesItems = [
     number: "05",
     title: "Floor cleaning and vacuuming.",
     description: "Create a cleaner and more welcoming workplace.",
-    image: "/Images/Service-15.jpg",
+    image: "/Images/FloorCleaning.jpg",
   },
   {
     id: 6,
@@ -57,7 +57,7 @@ const servicesItems = [
     number: "06",
     title: "General household cleaning.",
     description: "Refresh your outdoor space with expert garden care.",
-    image: "/Images/Service-16.jpg",
+    image: "/Images/GeneralHouseholdCleaning.jpg",
   },
 ];
 
