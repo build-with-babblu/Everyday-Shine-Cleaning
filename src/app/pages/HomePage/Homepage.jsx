@@ -640,12 +640,12 @@ export function ContForm({ handleSubmit, formData, handleChange }) {
               required
             >
               <option value="">-- Choose an Services --</option>
-              <option value="farming">Vertical Farming Solutions</option>
-              <option value="Seasonal">Seasonal Gardening</option>
-              <option value="smart">Smart Gardening</option>
-              <option value="comercial">Commercial Gardening </option>
-              <option value="largescale">Large-Scale Gardening </option>
-              <option value="newgarden">Garden Installation </option>
+              <option value="farming">Domestic Cleaning</option>
+              <option value="Seasonal">Commercial Cleaning</option>
+              <option value="smart">Deep Cleaning</option>
+              <option value="comercial">End of Tenancy Cleaning</option>
+              <option value="largescale">Office Cleaning</option>
+              <option value="newgarden">Garden Cleaning</option>
               <option value="Other">Other</option>
             </Form.Select>
           </Form.Group>
