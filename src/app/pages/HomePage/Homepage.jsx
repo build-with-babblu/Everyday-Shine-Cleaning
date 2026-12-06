@@ -20,8 +20,8 @@ function Homepage() {
   const generationStats = [
     { id: 1, value: 150, suffix: "+", label: "Happy Customers" },
     { id: 2, value: 100, suffix: "%", label: "Service Guarantee" },
-    { id: 3, value: 30, suffix: "+", label: "Cleaners" },
-    { id: 4, value: 1000, suffix: "", label: "Cleans Completed" },
+    { id: 3, value: 5, suffix: "★", label: "Customer Satisfaction" },
+    { id: 4, value: 7, suffix: "Days", label: "Flexible Booking" },
   ];
   const [statsRefreshKey, setStatsRefreshKey] = useState(0);
 
