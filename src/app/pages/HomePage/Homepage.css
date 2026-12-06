@@ -1708,3 +1708,316 @@ div[class^="bubble-"] {
 
 
 /* ObsulateSection Ended */
+
+
+/* Responsive Started  */
+
+@media (max-width: 1599px){
+
+    .OurServicesSec {
+        padding: 120px 75px 90px;
+    }
+    .OurServicesSec .ServicesData .Lrtd h2 {
+        font-size: 46px;
+    }
+    .OurServicesSec .ServicesData .Lrtd {
+        gap: 22px;
+    }
+    .OurServicesSec:after {
+        width: 625px;
+        height: 336px;
+        top: 78px;
+    }
+    .OurServicesSec .ServicesData {
+        gap: 110px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody {
+        gap: 4px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody h3 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody p {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+    }
+
+}
+
+@media (max-width: 1399px){
+
+    .OurServicesSec {
+        padding: 100px 35px 80px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData {
+        grid-gap: 35px 22px;
+    }
+
+    .ContRight h6 {
+        color: var(--primary-color);
+        text-align: center;
+        font-size: 24px;
+        font-weight: 600;
+    }
+    .ContRight {
+        padding: 40px 32px 40px;
+    }
+
+
+
+}
+
+@media (max-width: 1299px){
+
+
+    .ContactUsSec .ContactUsData {
+        grid-template-columns: 1fr;
+    }
+    
+
+    .NextGenSection {
+        padding: 60px 0 0;
+    }
+    .NextGenSection .NextGenData h2 {
+        font-size: 50px;
+    }
+    .NextGenSection .NextGenData p {
+        font-size: 16px;
+    }
+    .NextGenSection .GenrationCount .GenCountItem h4 {
+        font-size: 45px;
+        text-align: center;
+    }
+    .NextGenSection .GenrationCount .GenCountItem p {
+        font-size: 16px;
+        max-width: 700px;
+    }
+    .NextGenSection {
+        min-height: 100%;
+    }
+
+
+
+}
+
+@media (max-width: 1199px){
+
+
+    .ObsulateSection {
+        justify-content: center;
+        min-height: 462px;
+    }
+    .ObsulateSection .ObsulateData {
+        padding: 0 10px;
+        align-items: center;
+    }
+    .ObsulateSection .ObsulateData h2 {
+        font-size: 50px;
+        text-align: center;
+    }
+
+
+
+}
+
+@media (max-width: 991px){
+
+    .CallAwaySec .CallAwayData {
+        grid-template-columns: 1fr;
+    }
+    .CallAwaySec .CallAwayData .leftcallaway {
+        display: flex;
+        justify-content: center;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway p {
+        font-size: 16px;
+        line-height: 24px;
+        max-width: 550px;
+        text-align: center;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway {
+        gap: 16px;
+    }
+    .CallAwaySec .CallAwayData .leftcallaway img {
+        max-width: 465px;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway {
+        align-items: center;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems {
+        max-width: 70%;
+        padding: 24px 0;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems .CallAwayCard .CallAwayCardText {
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 787px){
+
+    .ObsulateSection {
+        min-height: 380px;
+        margin: 20px;
+    }
+    .ObsulateSection .ObsulateData h2 {
+        font-size: 38px;
+    }
+    
+
+    .NextGenSection .NextGenData h2 {
+        font-size: 36px;
+    }
+    .NextGenSection .NextGenData p {
+        max-width: 600px;
+    }
+    .NextGenSection .GenrationCount {
+        grid-template-columns: 1fr 1fr;
+        min-height: 220px;
+    }
+    .NextGenSection .GenrationCount .GenCountItem {
+        border-right: 1px solid var(--background1);
+        border-bottom: 1px solid var(--background1);
+    }
+    .NextGenSection .GenrationCount .GenCountItem:nth-child(3) {
+        border-bottom: none;
+    }
+    .NextGenSection .GenrationCount .GenCountItem:nth-child(4) {
+        border-bottom: none;
+    }
+    .NextGenSection .GenrationCount .GenCountItem h4 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 767px){
+
+    .ContRight form .row{
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 667px){
+
+    .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems {
+        max-width: 90%;
+    }
+
+}
+
+@media (max-width: 580px){
+
+    .ContactUsSec .ContactUsData {
+        padding: 0 10px;
+    }
+    .ContactUsSec {
+        padding: 60px 0;
+        border-radius: 50px;
+    }
+
+}
+
+@media (max-width: 540px){
+
+    .ObsulateSection {
+        min-height: 306px;
+    }
+    .ObsulateSection .ObsulateData h2 {
+        font-size: 32px;
+    }
+
+    .CallAwaySec .CallAwayData .leftcallaway img {
+        max-width: 360px;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway h2 {
+        font-size: 26px;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems .CallAwayCard .CallAwayCardText h4 {
+        font-size: 26px;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems .CallAwayCard .CallAwayCardText p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .CallAwaySec .CallAwayData .Rightcallaway p {
+        max-width: 455px;
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .CallAwaySec {
+        padding: 60px 0;
+    }
+
+    .ContRight {
+        padding: 40px 15px;
+    }
+
+    .NextGenSection .NextGenData h2 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    .NextGenSection .NextGenData p {
+        max-width: 450px;
+    }
+    .NextGenSection {
+        padding: 24px 0 0;
+    }
+    .NextGenSection .NextGenData .playIcon {
+        width: 55px;
+        height: 55px;
+        font-size: 18px;
+    }
+    .NextGenSection .NextGenData .circleText text {
+        font-size: 14px;
+        letter-spacing: 6px;
+    }
+    .NextGenSection .GenrationCount .GenCountItem h4 {
+        font-size: 32px;
+    }
+    .NextGenSection .GenrationCount .GenCountItem p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 440px){
+
+    .NextGenSection .GenrationCount {
+        grid-template-columns: 1fr;
+        grid-gap: 25px;
+        min-height: 220px;
+    }
+    .NextGenSection .GenrationCount .GenCountItem:nth-child(3) {
+        border-bottom: 1px solid var(--background1);
+    }
+    .NextGenSection .GenrationCount .GenCountItem {
+        padding: 20px 0px;
+    }
+    .NextGenSection {
+        gap: 48px;
+    }
+    .NextGenSection .NextGenData h2 {
+        font-size: 28px;
+        line-height: 38px;
+        text-align: center;
+    }
+    .NextGenSection .NextGenData p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 410px){
+
+    .ObsulateSection .ObsulateData h2 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+
+
+}

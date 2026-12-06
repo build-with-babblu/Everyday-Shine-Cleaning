@@ -231,7 +231,7 @@
 /* TABLET */
 
 @media (max-width: 991px) {
-  .cleaning-faq-section {
+  .CleaningFAQ {
     padding: 75px 0;
   }
 
@@ -242,12 +242,31 @@
   .faq-bottom-cta {
     margin-top: 50px;
   }
+  .CleaningFAQ .FAQHeading h2 {
+      font-size: 38px;
+  }
+  .CleaningFAQ .FAQHeading {
+      gap: 8px;
+  }
+  .faq-intro, .faq-feature {
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+  }
 }
 
 /* MOBILE */
 
 @media (max-width: 767px) {
-  .cleaning-faq-section {
+
+  .CleaningFAQ .FAQHeading h2 {
+    font-size: 32px;
+  }
+  .CleaningFAQ .FAQHeading p {
+      max-width: 565px;
+      font-size: 14px;
+  }
+  .CleaningFAQ {
     padding: 60px 0;
   }
 
@@ -290,5 +309,13 @@
   .faq-bottom-cta .HeroBtn a {
     width: 100%;
     justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .faq-bottom-cta .sd {
+    align-items: center;
+    text-align: center;
   }
 }

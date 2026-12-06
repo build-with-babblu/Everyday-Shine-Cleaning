@@ -47,7 +47,7 @@
 .FooterSection .FooterData .TopFTR .head h6{
     font-size: 18px;
     font-weight: 600;
-    line-height: 30x;
+    line-height: 30px;
     letter-spacing: 1.2;
     color: var(--dark-blue-color);
     font-family: var(--primaryfonts);
@@ -268,5 +268,196 @@
     font-weight: 600;
     &:hover{
         color: var(--log-green-color);
+    }
+}
+
+
+/* Responsive Start  */
+
+@media (max-width: 1399px){
+
+    .FooterSection .FooterData .MidFTR {
+        grid-gap: 50px;
+    }
+
+}
+
+@media (max-width: 1299px){
+
+    .FooterSection .FooterData .MidFTR {
+        grid-template-columns: auto;
+    }
+    .FooterSection .FooterData .MidFTR .MidLog {
+        align-items: center;
+    }
+    .FooterSection .FooterData .TouchFTR {
+        align-items: center;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv {
+        width: 100%;
+    }
+    .FooterSection:after {
+        width: 162px;
+        height: 130px;
+    }
+    .FooterSection .FooterData .MidFTR .MidLog p {
+        text-align: center;
+    }
+    .FooterSection .FooterData {
+        max-width: 95%;
+    }
+
+}
+
+@media (max-width: 1199px){
+
+    .FooterSection .FooterData .TopFTR .head h2 {
+        font-size: 38px;
+    }
+    .FooterSection .FooterData .TopFTR .head h6 {
+        font-size: 16px;
+    }
+    .FooterSection .FooterData .TopFTR {
+        padding-bottom: 20px;
+    }
+    
+}
+
+@media (max-width: 991px){
+
+    .FooterSection:after {
+        width: 145px;
+        height: 120px;
+    }
+    .FooterSection .FooterData .TopFTR .head h2 {
+        font-size: 32px;
+    }
+    .FooterSection .FooterData .TopFTR .head h6 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .FooterSection .FooterData .TopFTR .head p {
+        font-size: 10px;
+    }
+    .FooterSection .FooterData .TopFTR span {
+        font-size: 10px;
+    }
+    .FooterSection .FooterData .MidFTR .MidLog img {
+        max-width: 240px;
+    }
+
+}
+
+@media (max-width: 767px){
+
+    .FooterSection:after {
+        width: 130px;
+        height: 110px;
+    }
+    .FooterSection .FooterData .TopFTR .head h2 {
+        font-size: 28px;
+    }
+    .FooterSection .FooterData .MidFTR .MidLog img {
+        max-width: 225px;
+    }
+    .FooterSection .FooterData .MidFTR .MidLog p {
+        max-width: 510px;
+        line-height: 24px;
+    }
+    .FooterSection .FooterData .MidFTR .SerbLink {
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+    .FooterSection .FooterData .SerbLink .SerbLinkItem h6 {
+        font-size: 20px;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv h5 {
+        font-size: 18px;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 699px){
+
+    .FooterSection .FooterData .BottomFTR {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+    }
+    .FooterSection .FooterData .BottomFTR p {
+        font-size: 14px;
+        font-weight: 400;
+    }
+    .FooterSection .FooterData .BottomFTR .terms {
+        gap: 50px;
+    }
+    .FooterSection .FooterData .BottomFTR .terms a {
+        font-size: 14px;
+        font-weight: 400;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv {
+        align-items: center;
+        gap: 2px;
+        margin-top: 12px;
+        padding: 16px 32px;
+        border-radius: 50px;
+        text-align: center;
+    }
+    .FooterSection .FooterData .TouchFTR {
+        gap: 4px;
+    }
+}
+
+@media (max-width: 480px){
+
+    .FooterSection .FooterData .TopFTR {
+        flex-direction: column;
+        text-align: center;
+        gap: 28px;
+    }
+    .FooterSection:after {
+        width: 107px;
+        height: 90px;
+    }
+    .FooterSection {
+        padding: 65px 0 20px;
+    }
+    .FooterSection .FooterData .SerbLink .adressItem {
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+    .FooterSection .FooterData .SerbLink .adressItem h6 {
+        font-size: 20px;
+    }
+    .FooterSection .FooterData .SerbLink .SerbLinkItem {
+        text-align: center;
+    }
+    .FooterSection .FooterData .TouchFTR h4 {
+        font-size: 20px;
+    }
+    .FooterSection .FooterData .TouchFTR p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv h5 {
+        font-size: 16px;
+    }
+    .FooterSection .FooterData .TouchFTR .TouchDiv {
+        gap: 6px;
+    }
+    .FooterSection .FooterData .TouchFTR {
+        padding-bottom: 18px;
+    }
+    .FooterSection .FooterData .BottomFTR p {
+        font-size: 12px;
+    }
+    .FooterSection .FooterData .BottomFTR {
+        gap: 8px;
+    }
+    .FooterSection .FooterData .BottomFTR .terms a {
+        font-size: 12px;
     }
 }

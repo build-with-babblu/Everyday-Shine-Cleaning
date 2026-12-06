@@ -11,7 +11,7 @@ import CountUp from "react-countup";
 import GoogleReviews from "@/app/components/GoogleReview/GoogleReviews";
 import { PiFlowerTulip, PiTreeEvergreenThin } from "react-icons/pi";
 import FAQ from "@/app/components/FAQ/FAQ";
-import Team from "@/app/components/Teams/Team";
+// import Team from "@/app/components/Teams/Team";
 import { SiCcleaner } from "react-icons/si";
 
 function Homepage() {
@@ -532,7 +532,7 @@ function Homepage() {
 
     
 
-    <Team/>
+    {/* <Team/> */}
 
     <section className="NextGenSection">
       <Container fluid className="container-xl">
@@ -577,7 +577,7 @@ export function ContForm({ handleSubmit, formData, handleChange }) {
     <h6>Book A Free Consultaion</h6>
     <Form onSubmit={handleSubmit}>
       <Row>
-        <Col md={6}>
+        <Col md={6} >
           <Form.Group controlId="formName" className="InptCntrl">
             <Form.Control
               type="text"
@@ -588,7 +588,7 @@ export function ContForm({ handleSubmit, formData, handleChange }) {
               required />
           </Form.Group>
         </Col>
-        <Col md={6}>
+        <Col md={6} >
           <Form.Group controlId="formName" className="InptCntrl">
             <Form.Control
               type="text"
@@ -604,7 +604,7 @@ export function ContForm({ handleSubmit, formData, handleChange }) {
       </Row>
 
       <Row>
-        <Col md={6}>
+        <Col md={6} >
           <Form.Group controlId="formPhone" className="InptCntrl">
             <Form.Control
               type="tel"
@@ -723,6 +723,7 @@ export function SpanHead({Text , Extraclass}) {
     {Text}</h6>
   </div>;
 }
+
 export function MainBTN({ Text, herfs, variant = "default" }) {
   return <div className={`HeroBtn ${variant === "dark" ? "DarkBtn" : ""}`}>
     <Link href={herfs}>{Text}</Link>
@@ -745,7 +746,7 @@ export function VideoButton() {
   const text = " WATCH OUR WORK  • WATCH OUR WORK • ";
   return (
     <Link
-      href="https://youtu.be/HERI2-3aQ0o?si=g7deN3d77COUHnSs"
+      href="https://youtu.be/aOkbWGzCQFE?si=QeLXhXLNgKp7jyJZ"
       className="videoBtn glightbox-video" >
       <svg className="circleText" viewBox="0 0 200 200">
         <defs>
