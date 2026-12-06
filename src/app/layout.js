@@ -20,7 +20,7 @@ export const metadata = {
 
   metadataBase: new URL("https://everyday-shine-cleaning.vercel.app"),
 
-  title: "Everyday Shine Cleaning | Garden Cleaning in Ilford",
+  title: "Everydayshine Group Ltd |  Everydayshine Cleaning Services",
 
   description:
     "Everyday Shine Cleaning provides professional garden cleaning, garden clearance, lawn maintenance, hedge trimming and weed removal services in Ilford, England.",
