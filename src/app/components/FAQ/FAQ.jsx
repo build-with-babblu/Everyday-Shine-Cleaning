@@ -117,7 +117,7 @@ const FAQList = ({ data }) => {
 
 const FAQ = () => {
   return (
-    <section className="CleaningFAQ">
+    <section className="CleaningFAQ" id="FAQ">
       <Container fluid className="container-xl">
         <div className="FAQHeading">
           <SpanHead Text="FAQ"/>

@@ -174,29 +174,48 @@
     font-size: 18px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .ContactUsMap iframe{
     width: 100%;
     height: 550px;
     border: none;
+}
+
+/* Respsive Start  */
+
+@media (max-width: 1399px){
+    .ContactTouchSec .ContactTouchSecData .ContactTopDiv .ContItems {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 1199px){
+    
+    .ContactTouchSec .ContactTouchSecData .ContactBottomDiv {
+        flex-direction: column;
+    }
+    .ContactTouchSec .ContactTouchSecData .ContactBottomDiv .LeftTexted {
+        align-items: center;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 540px){
+    
+    .ContactTouchSec .ContactTouchSecData .ContactBottomDiv .LeftTexted h2 {
+        font-size: 36px;
+    }
+    .ContactTouchSec .ContactTouchSecData .ContactBottomDiv .LeftTexted p {
+        font-size: 16px;
+    }
+    .ContactTouchSec .ContactTouchSecData .ContactTopDiv .ContHead h2 {
+        font-size: 36px;
+    }
+    .ContactTouchSec .ContactTouchSecData .ContactTopDiv .ContHead p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
 }

@@ -192,3 +192,58 @@
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
+/* Responsive Started  */
+
+@media (max-width: 1399px){
+
+    .DomasticIncludeSec .Included-Data .DomasticHeading h3 {
+        font-size: 48px;
+    }
+    .DomasticIncludeSec {
+        padding: 70px 0;
+    }
+    .SerCardsData .ServicesCard .ServsBody h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+    .SerCardsData {
+        grid-gap: 42px;
+    }
+    .SerCardsData .ServicesCard .ServsBody p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+
+}
+
+@media (max-width: 1099px){
+
+    .DomasticIncludeSec .Included-Data {
+        gap: 60px;
+    }
+    .SerCardsData {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+}
+
+@media (max-width: 767px){
+
+    .DomasticIncludeSec .Included-Data .DomasticHeading h3 {
+        font-size: 36px;
+        line-height: 55px;
+    }
+
+
+}
+@media (max-width: 640px){
+
+    .SerCardsData {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+
+}

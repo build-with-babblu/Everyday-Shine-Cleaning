@@ -107,8 +107,8 @@ function Header() {
                   <NavDropdown.Item href="/officecleaning">Office Cleaning</NavDropdown.Item>
                   <NavDropdown.Item href="/gardencleaning">Garden Cleaning</NavDropdown.Item>
                 </NavDropdown>
-                <Nav.Link href="/#Team">Teams</Nav.Link>
-                <Nav.Link href="/#Contact">Contact</Nav.Link>
+                <Nav.Link href="/#FAQ">Faq</Nav.Link>
+                <Nav.Link href="/contact-us">Contact</Nav.Link>
               </Nav>
               <div className="phone-box">
                 <div className="phone-icon">
