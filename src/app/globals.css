@@ -296,3 +296,14 @@ a {
     100% { transform: scale(1) rotate(0deg) translateY(0%) translateX(0%);
          -webkit-transform: scale(1) rotate(0deg) translateY(0%) translateX(0%); opacity: 1; }
 }
+
+
+/* Responsive Started */
+
+@media (max-width: 480px){
+
+  .SpanHeading h6 {
+    font-size: 12px;
+  }
+  
+}

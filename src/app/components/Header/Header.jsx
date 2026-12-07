@@ -90,7 +90,7 @@ function Header() {
 
             <Offcanvas.Header closeButton>
               <Offcanvas.Title>
-                BigDayVisuals
+                Everydayshine Group Ltd
               </Offcanvas.Title>
             </Offcanvas.Header>
 

@@ -1714,6 +1714,23 @@ div[class^="bubble-"] {
 
 @media (max-width: 1599px){
 
+    .WeWorkSection {
+        padding: 70px 0;
+    }
+    .WeWorkSection .WeWorkData .WeWorkHeading h2 {
+        font-size: 44px;
+    }
+    .WeWorkSection .WeWorkData {
+        gap: 70px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv {
+        gap: 20px;
+        padding: 26px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv h3 {
+        font-size: 24px;
+    }
+
     .OurServicesSec {
         padding: 120px 75px 90px;
     }
@@ -1743,6 +1760,52 @@ div[class^="bubble-"] {
         font-weight: 500;
         line-height: 20px;
     }
+    .HeroSection .HeroContData {
+        padding: 0 70px;;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 55px;
+        line-height: 70px;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        max-width: 585px;
+        font-size: 14px;
+        line-height: 24px;
+    }
+    .HeroSection .HeroContData .HeroLeft p.bold {
+        font-size: 12px;
+    }
+    .HeroSection .HeroContData .HeroLeft .quick-contact-strip span {
+        font-size: 12px;
+    }
+    .HeroSection .HeroContData .HeroLeft .quick-contact-strip a {
+        font-size: 13px;
+    }
+    .HeroSection .HeroContData .HeroLeft .HeroBTNDiv {
+        margin-top: 20px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.one {
+        left: -40%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat p {
+        font-size: 12px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat h6 {
+        font-size: 14px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat svg {
+        width: 24px;
+        height: 24px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: -40%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.two {
+        left: 65%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.four {
+        left: 60%;
+    }
 
 }
 
@@ -1753,6 +1816,23 @@ div[class^="bubble-"] {
     }
     .OurServicesSec .ServicesData .ServicesCardData {
         grid-gap: 35px 22px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsPic img {
+        min-height: 415px;
+        max-height: 415px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody h3 {
+        font-size: 22px;
+    }
+    .OurServicesSec .ServicesData .Lrtd h2 {
+        font-size: 42px;
+    }
+    .OurServicesSec .ServicesData .Lrtd p {
+        font-size: 14px;
+    }
+    .OurServicesSec:after {
+        width: 580px;
+        height: 300px;
     }
 
     .ContRight h6 {
@@ -1765,6 +1845,19 @@ div[class^="bubble-"] {
         padding: 40px 32px 40px;
     }
 
+    .AboutUsSec {
+        padding: 75px 0;
+    }
+    .AboutUsSec .AboutUsData .LeftAbutDiv h2 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+    .AboutUsSec .AboutUsData .LeftAbutDiv {
+        gap: 32px;
+        justify-content: center;
+    }
+    
+
 
 
 }
@@ -1775,7 +1868,21 @@ div[class^="bubble-"] {
     .ContactUsSec .ContactUsData {
         grid-template-columns: 1fr;
     }
-    
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv h3 {
+        font-size: 20px;
+        margin-top: 20px !important;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv {
+        gap: 10px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv:after {
+        width: 91px;
+        inset: 65px -50px auto auto;
+    }
 
     .NextGenSection {
         padding: 60px 0 0;
@@ -1797,6 +1904,19 @@ div[class^="bubble-"] {
     .NextGenSection {
         min-height: 100%;
     }
+    .HeroBottomDiv .btmcarddiv {
+        gap: 22px;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 46px;
+        line-height: 55px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat {
+        width: 162px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: -20%;
+    }
 
 
 
@@ -1817,12 +1937,122 @@ div[class^="bubble-"] {
         font-size: 50px;
         text-align: center;
     }
+    .OurServicesSec .ServicesData .Lrtd h2 {
+        font-size: 38px;
+    }
+    .OurServicesSec:after {
+        width: 520px;
+        height: 285px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsPic img {
+        min-height: 350px;
+        max-height: 350px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody {
+        padding: 0 6px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData .ServicesCard .ServsBody h3 {
+        font-size: 20px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv:nth-last-of-type(3):after{
+        display: none;
+    }
+    .HeroSection .HeroContData {
+        grid-template-columns: auto;
+    }
+    .HeroSection .HeroContData .HeroLeft {
+        align-items: center;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 68px;
+        line-height: 80px;
+        text-align: center;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        font-size: 16px;
+        line-height: 30px;
+        text-align: center;
+    }
+    .HeroSection .HeroContData .HeroLeft p.bold, .HeroSection .HeroContData .HeroLeft .quick-contact-strip span {
+        font-size: 14px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.one {
+        left: 10%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat {
+        width: 205px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: 15%;
+    }
+    .HeroBottomDiv {
+        border-radius: 0 ;
+        padding: 20px 0 30px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .icon {
+        width: 52px;
+        height: 52px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .icon svg {
+        width: 24px;
+        height: 24px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd {
+        grid-template-columns: 55px auto;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .text {
+        gap: 0px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .text h4 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .text p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .AboutUsSec .AboutUsData {
+        grid-template-columns: 1fr;
+    }
+    .AboutUsSec .AboutUsData .LeftAbutDiv {
+        align-items: center;
+        text-align: center;
+    }
+    .AboutUsSec .AboutUsData .MidAbutDiv {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv {
+        max-height: 350px;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv img{
+        object-position: center;
+    }
 
 
 
 }
 
 @media (max-width: 991px){
+
+    .OurServicesSec .ServicesData .Lrtd {
+        gap: 20px;
+    }
+    .OurServicesSec .ServicesData .Lrtd h2 {
+        font-size: 34px;
+    }
+    .OurServicesSec:after {
+        display: none;
+    }
+    .OurServicesSec .ServicesData {
+        gap: 75px;
+    }
+    .OurServicesSec .ServicesData .ServicesCardData {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
     .CallAwaySec .CallAwayData {
         grid-template-columns: 1fr;
@@ -1853,6 +2083,75 @@ div[class^="bubble-"] {
     .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems .CallAwayCard .CallAwayCardText {
         text-align: center;
     }
+    .AboutUsSec .AboutUsData .LeftAbutDiv {
+        gap: 22px;
+    }
+    .AboutUsSec .AboutUsData .MidAbutDiv {
+        grid-template-columns: 1fr 1fr;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData h2 {
+        font-size: 44px;
+        line-height: 52px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData h5 {
+        font-size: 24px;
+        line-height: 40px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData p {
+        max-width: 610px;
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData .GrassItems {
+        gap: 16px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData .GrassBTN {
+        margin-top: 34px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData .GrassItems h6 {
+        font-size: 10px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData {
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 867px){
+
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 56px;
+        line-height: 70px;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        font-size: 14px;
+        line-height: 26px;
+    }
+    .HeroSection .HeroContData .HeroLeft {
+        gap: 18px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.one {
+        left: 0%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.two {
+        left: 70%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: 0%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.four {
+        left: 70%;
+    }
+    .HeroSection .HeroContData .HeroLeft p.bold, .HeroSection .HeroContData .HeroLeft .quick-contact-strip span {
+        font-size: 12px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .icon {
+        margin: 0 auto;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd {
+        grid-template-columns: auto;
+        text-align: center;
+    }
 
 }
 
@@ -1866,6 +2165,12 @@ div[class^="bubble-"] {
         font-size: 38px;
     }
     
+    .OurServicesSec .ServicesData .ServicesCardData {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .OurServicesSec {
+        padding: 80px 10px 65px;
+    }
 
     .NextGenSection .NextGenData h2 {
         font-size: 36px;
@@ -1898,6 +2203,16 @@ div[class^="bubble-"] {
     .ContRight form .row{
         gap: 20px;
     }
+    .HeroSection .HeroContData {
+        padding: 0 0px;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 br {
+        display: none;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 42px;
+        line-height: 50px;
+    }
 
 }
 
@@ -1906,6 +2221,39 @@ div[class^="bubble-"] {
     .CallAwaySec .CallAwayData .Rightcallaway .CallawayItems {
         max-width: 90%;
     }
+    .AboutUsSec .AboutUsData .LeftAbutDiv h2 {
+        font-size: 32px;
+    }
+    .AboutUsSec .AboutUsData .LeftAbutDiv p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .AboutUsSec .AboutUsData .MidAbutDiv {
+        grid-template-columns: 1fr;
+    }
+    .AboutUsSec .AboutUsData .MidAbutDiv .Smabtcard {
+        align-items: center;
+        text-align: center;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv h5 {
+        font-size: 28px;
+        line-height: 30px;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv h5 span {
+        font-size: 24px;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv {
+        gap: 8px;
+        min-height: 105px;
+        min-width: 180px;
+        border-radius: 12px;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv .Expdiv p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+
 
 }
 
@@ -1917,6 +2265,51 @@ div[class^="bubble-"] {
     .ContactUsSec {
         padding: 60px 0;
         border-radius: 50px;
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .WeWorkSection .WeWorkData .WeWorkItems .WorkProposalDiv::after{
+        display: none;
+    }
+    .WeWorkSection .WeWorkData .WeWorkHeading h2 {
+        font-size: 34px;
+    }
+    .HeroSection {
+        padding: 60px 0 0;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 34px;
+        line-height: 40px;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        max-width: 420px;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.one {
+        top: 290px;
+        left: 10%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.two {
+        top: 290px;
+        left: 50%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: 10%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.four {
+        left: 50%;
+    }
+    .HeroBottomDiv .btmcarddiv {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .text h4 {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .HeroBottomDiv .btmcarddiv .btmcrd .text p {
+        font-size: 14px;
+        line-height: 20px;
     }
 
 }
@@ -1981,9 +2374,81 @@ div[class^="bubble-"] {
     .NextGenSection .GenrationCount .GenCountItem p {
         font-size: 14px;
     }
+    .GrassrootSection .GrassRootData .GrassContentData h2 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData h5 {
+        font-size: 16px;
+        line-height: 32px;
+    }
+    .GrassrootSection .GrassRootData .GrassContentData p {
+        max-width: 510px;
+        font-size: 14px;
+        line-height: 20px;
+    }
 
 }
+@media (max-width: 480px){
 
+    .OurServicesSec .ServicesData .Lrtd h2 {
+        font-size: 26px;
+    }
+    .HeroSection {
+        padding: 45px 0 0;
+    }
+    .HeroSection:before {
+        display: none;
+    }
+    .HeroSection .HeroContData {
+        grid-gap: 20px;
+    }
+    .HeroSection img.BrickHero1 , .HeroSection img.BrickHero2 {
+        display: none;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 br {
+        display: block;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 42px;
+        line-height: 52px;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        max-width: 380px;
+    }
+    .HeroSection .HeroContData .HeroLeft .quick-contact-strip {
+        flex-direction: column;
+    }
+    .HeroSection .HeroContData .HeroRight img.hro {
+        width: 100%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.one {
+        top: 260px;
+        left: 0%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.two {
+        top: 260px;
+        left: 50%;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat.three {
+        left: 0%;
+    }
+    .AboutUsSec .AboutUsData .RytAbutDiv {
+        max-height: 290px;
+    }
+    .AboutUsSec .AboutUsData .LeftAbutDiv h2 {
+        font-size: 28px;
+        line-height: 42px;
+    }
+    .ExploreKeySec .ExploreItems .ExploreTrack a {
+        font-size: 22px;
+    }
+    .ExploreKeySec {
+        min-height: 90px;
+    }
+
+
+}
 @media (max-width: 440px){
 
     .NextGenSection .GenrationCount {
@@ -2008,6 +2473,16 @@ div[class^="bubble-"] {
     .NextGenSection .NextGenData p {
         font-size: 14px;
     }
+    .ObsulateSection .ObsulateData .ObsulateContact {
+        gap: 14px;
+        flex-direction: column;
+    }
+    .ObsulateSection .ObsulateData h2 {
+        font-size: 28px;
+    }
+    .ObsulateSection .ObsulateData {
+        gap: 32px;
+    }
 
 }
 
@@ -2016,6 +2491,25 @@ div[class^="bubble-"] {
     .ObsulateSection .ObsulateData h2 {
         font-size: 28px;
         line-height: 40px;
+    }
+    .HeroSection .HeroContData .HeroLeft h2 {
+        font-size: 36px;
+        line-height: 42px;
+    }
+    .HeroSection .HeroContData .HeroLeft p {
+        line-height: 24px;
+    }
+    .HeroSection .HeroContData .HeroLeft p.bold {
+        line-height: 22px;
+    }
+    .HeroSection .HeroContData .HeroLeft .HeroBTNDiv {
+        flex-direction: column;
+    }
+    .HeroSection .HeroContData .HeroRight .gd-cat {
+        width: 155px;
+    }
+    .HeroSection .HeroContData .HeroRight img.brick {
+        display: none;
     }
 
 
