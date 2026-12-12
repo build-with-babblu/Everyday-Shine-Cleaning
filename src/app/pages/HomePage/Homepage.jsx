@@ -466,7 +466,7 @@ function Homepage() {
       </Container>
     </section>
 
-    <section className="ObsulateSection">
+    {/* <section className="ObsulateSection">
       <div className="ObsulateData">
         <h2>Get your first <span>cleaning</span> <br /> <span>absolutely</span> for free.</h2>
         <div className="ObsulateContact">
@@ -477,7 +477,7 @@ function Homepage() {
           </div>
         </div>
       </div>
-    </section>
+    </section> */}
 
     <GoogleReviews/>
 
